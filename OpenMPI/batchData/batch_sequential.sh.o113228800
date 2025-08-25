@@ -1,0 +1,18 @@
+Advection of a 1920x10000 global field over 1x1 processes for 100 steps.
+Advection time 9.73e+00s, GFLOPs rate=3.95e+00 (per core 3.95e+00)
+Avg error of final field:  3.057e-02
+Max error of final field:  6.609e-02
+gadi-cpu-clx-1106.gadi.nci.org.au
+
+======================================================================================
+                  Resource Usage on 2024-04-08 22:49:05:
+   Job Id:             113228800.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      0.10
+   NCPUs Requested:    1                      NCPUs Used: 1               
+                                           CPU Time Used: 00:00:11        
+   Memory Requested:   64.0GB                Memory Used: 430.66MB        
+   Walltime requested: 00:02:50            Walltime Used: 00:00:11        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================

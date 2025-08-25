@@ -1,0 +1,96 @@
+
+mpirun -np 3 ./testAdvect 1000 1000 100
+Advection of a 1000x1000 global field over 3x1 processes for 100 steps.
+Advection time 8.33e-02s, GFLOPs rate=2.40e+01 (per core 8.00e+00)
+Avg error of final field:  3.083e-02
+Max error of final field:  1.069e+00
+
+
+mpirun -np 6 ./testAdvect 1000 1000 100
+Advection of a 1000x1000 global field over 6x1 processes for 100 steps.
+Advection time 4.78e-02s, GFLOPs rate=4.19e+01 (per core 6.98e+00)
+Avg error of final field:  6.529e-02
+Max error of final field:  1.231e+00
+
+
+mpirun -np 12 ./testAdvect 1000 1000 100
+Advection of a 1000x1000 global field over 12x1 processes for 100 steps.
+Advection time 2.77e-02s, GFLOPs rate=7.22e+01 (per core 6.02e+00)
+Avg error of final field:  1.498e-01
+Max error of final field:  1.827e+00
+
+
+mpirun -np 24 ./testAdvect 1000 1000 100
+Advection of a 1000x1000 global field over 24x1 processes for 100 steps.
+Advection time 1.88e-02s, GFLOPs rate=1.06e+02 (per core 4.43e+00)
+Avg error of final field:  3.071e-01
+Max error of final field:  1.969e+00
+
+
+mpirun -np 48 ./testAdvect 1000 1000 100
+Advection of a 1000x1000 global field over 48x1 processes for 100 steps.
+Advection time 2.16e-02s, GFLOPs rate=9.25e+01 (per core 1.93e+00)
+Avg error of final field:  6.332e-01
+Max error of final field:  2.000e+00
+
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+gadi-cpu-clx-2559.gadi.nci.org.au
+
+======================================================================================
+                  Resource Usage on 2024-04-04 19:43:00:
+   Job Id:             112850863.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      0.40
+   NCPUs Requested:    48                     NCPUs Used: 48              
+                                           CPU Time Used: 00:05:48        
+   Memory Requested:   32.0GB                Memory Used: 18.2GB          
+   Walltime requested: 00:01:00            Walltime Used: 00:00:15        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================

@@ -1,0 +1,17 @@
+Advection of a 5000x100000 global field over 1x1 processes for 100 steps.
+Advection time 1.75e+02s, GFLOPs rate=5.73e+00 (per core 5.73e+00)
+Avg error of final field:  1.229e-02
+=>> PBS: job killed: walltime 198 exceeded limit 170
+
+======================================================================================
+                  Resource Usage on 2024-04-05 16:59:28:
+   Job Id:             112981489.gadi-pbs
+   Project:            c07
+   Exit Status:        -29 (Job failed due to exceeding walltime)
+   Service Units:      0.90
+   NCPUs Requested:    1                      NCPUs Used: 1               
+                                           CPU Time Used: 00:03:17        
+   Memory Requested:   32.0GB                Memory Used: 7.67GB          
+   Walltime requested: 00:02:50            Walltime Used: 00:03:23        
+   JobFS requested:    100.0MB                JobFS used: 8.04MB          
+======================================================================================

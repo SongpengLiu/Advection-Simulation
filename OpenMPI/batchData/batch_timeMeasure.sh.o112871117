@@ -1,0 +1,14 @@
+=>> PBS: job killed: walltime 11 exceeded limit 10
+
+======================================================================================
+                  Resource Usage on 2024-04-04 22:12:03:
+   Job Id:             112871117.gadi-pbs
+   Project:            c07
+   Exit Status:        -29 (Job failed due to exceeding walltime)
+   Service Units:      0.05
+   NCPUs Requested:    2                      NCPUs Used: 2               
+                                           CPU Time Used: 00:00:17        
+   Memory Requested:   16.0GB                Memory Used: 709.68MB        
+   Walltime requested: 00:00:10            Walltime Used: 00:00:22        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================

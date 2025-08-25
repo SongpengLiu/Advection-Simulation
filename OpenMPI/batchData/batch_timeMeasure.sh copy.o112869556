@@ -1,0 +1,17 @@
+time for send/receive 1 double: 1.15e-05 s 
+time for send/receive 2 double: 3.65e-06 s 
+gadi-cpu-clx-1079.gadi.nci.org.au
+gadi-cpu-clx-1079.gadi.nci.org.au
+
+======================================================================================
+                  Resource Usage on 2024-04-04 21:57:40:
+   Job Id:             112869556.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      0.00
+   NCPUs Requested:    2                      NCPUs Used: 2               
+                                           CPU Time Used: 00:00:01        
+   Memory Requested:   16.0GB                Memory Used: 747.18MB        
+   Walltime requested: 00:00:10            Walltime Used: 00:00:01        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================

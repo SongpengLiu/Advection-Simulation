@@ -1,0 +1,31 @@
+
+mpirun -np 4 ./testAdvect 19200 19200 100
+Advection of a 19200x19200 global field over 4x1 processes for 100 steps.
+Advection time 3.75e+01s, GFLOPs rate=1.96e+01 (per core 4.91e+00)
+Avg error of final field:  4.542e-10
+Max error of final field:  1.095e-09
+
+
+mpirun -np 16 ./testAdvect 19200 19200 100
+Advection of a 19200x19200 global field over 16x1 processes for 100 steps.
+Advection time 2.37e+01s, GFLOPs rate=3.11e+01 (per core 1.94e+00)
+Avg error of final field:  4.542e-10
+Max error of final field:  1.095e-09
+
+
+mpirun -np 32 ./testAdvect 19200 19200 100
+Advection of a 19200x19200 global field over 32x1 processes for 100 steps.
+=>> PBS: job killed: walltime 78 exceeded limit 60
+
+======================================================================================
+                  Resource Usage on 2024-04-05 20:28:11:
+   Job Id:             113003134.gadi-pbs
+   Project:            c07
+   Exit Status:        -29 (Job failed due to exceeding walltime)
+   Service Units:      2.35
+   NCPUs Requested:    48                     NCPUs Used: 48              
+                                           CPU Time Used: 00:13:12        
+   Memory Requested:   32.0GB                Memory Used: 17.55GB         
+   Walltime requested: 00:01:00            Walltime Used: 00:01:28        
+   JobFS requested:    100.0MB                JobFS used: 8.16MB          
+======================================================================================

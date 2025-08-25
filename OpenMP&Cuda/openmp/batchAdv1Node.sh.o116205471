@@ -1,0 +1,30 @@
+
+OMP_NUM_THREADS=1 numactl --cpunodebind=0 --membind=0 ./testAdvect 10000 10000 100
+Advection of a 10000x10000 global field on 1 threads for 100 steps.
+Advection time 2.95e+01s, GFLOPs rate=6.79e+00 (per core 6.79e+00)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=3 numactl --cpunodebind=0 --membind=0 ./testAdvect 10000 10000 100
+Advection of a 10000x10000 global field on 3 threads for 100 steps.
+Advection time 2.05e+01s, GFLOPs rate=9.77e+00 (per core 3.26e+00)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=6 numactl --cpunodebind=0 --membind=0 ./testAdvect 10000 10000 100
+=>> PBS: job killed: walltime 77 exceeded limit 60
+
+======================================================================================
+                  Resource Usage on 2024-05-21 23:36:47:
+   Job Id:             116205471.gadi-pbs
+   Project:            c07
+   Exit Status:        -29 (Job failed due to exceeding walltime)
+   Service Units:      7.04
+   NCPUs Requested:    48                     NCPUs Used: 48              
+                                           CPU Time Used: 00:01:50        
+   Memory Requested:   32.0GB                Memory Used: 1.5GB           
+   Walltime requested: 00:01:00            Walltime Used: 00:01:28        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================

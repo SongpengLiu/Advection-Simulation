@@ -1,0 +1,51 @@
+
+mpirun -np 8 ./testAdvect 1920 10000 100
+Advection of a 1920x10000 global field over 8x1 processes for 100 steps.
+Advection time 1.67e+00s, GFLOPs rate=2.30e+01 (per core 2.88e+00)
+Avg error of final field:  3.057e-02
+Max error of final field:  6.609e-02
+
+
+mpirun -np 24 ./testAdvect 1920 10000 100
+Advection of a 1920x10000 global field over 24x1 processes for 100 steps.
+Advection time 6.01e-01s, GFLOPs rate=6.39e+01 (per core 2.66e+00)
+Avg error of final field:  3.057e-02
+Max error of final field:  6.609e-02
+
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+gadi-cpu-clx-2844.gadi.nci.org.au
+
+======================================================================================
+                  Resource Usage on 2024-04-07 20:35:27:
+   Job Id:             113094829.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      0.11
+   NCPUs Requested:    24                     NCPUs Used: 24              
+                                           CPU Time Used: 00:01:28        
+   Memory Requested:   32.0GB                Memory Used: 9.11GB          
+   Walltime requested: 00:02:00            Walltime Used: 00:00:08        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================

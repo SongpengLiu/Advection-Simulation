@@ -1,0 +1,16 @@
+time1: 1.14e-07 , time2: 1.32e-07 s 
+gadi-cpu-clx-1077.gadi.nci.org.au
+gadi-cpu-clx-1077.gadi.nci.org.au
+
+======================================================================================
+                  Resource Usage on 2024-04-05 21:52:57:
+   Job Id:             113007974.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      0.01
+   NCPUs Requested:    2                      NCPUs Used: 2               
+                                           CPU Time Used: 00:00:01        
+   Memory Requested:   32.0GB                Memory Used: 926.32MB        
+   Walltime requested: 00:00:50            Walltime Used: 00:00:02        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================

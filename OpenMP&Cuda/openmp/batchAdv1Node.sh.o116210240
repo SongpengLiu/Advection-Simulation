@@ -1,0 +1,55 @@
+
+OMP_NUM_THREADS=1 numactl --cpunodebind=0 --membind=0 ./testAdvect 10000 10000 100
+Advection of a 10000x10000 global field on 1 threads for 100 steps.
+Advection time 2.97e+01s, GFLOPs rate=6.74e+00 (per core 6.74e+00)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=3 numactl --cpunodebind=0 --membind=0 ./testAdvect 10000 10000 100
+Advection of a 10000x10000 global field on 3 threads for 100 steps.
+Advection time 2.22e+01s, GFLOPs rate=9.01e+00 (per core 3.00e+00)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=6 numactl --cpunodebind=0 --membind=0 ./testAdvect 10000 10000 100
+Advection of a 10000x10000 global field on 6 threads for 100 steps.
+Advection time 1.93e+01s, GFLOPs rate=1.03e+01 (per core 1.72e+00)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=12 numactl --cpunodebind=0 --membind=0 ./testAdvect 10000 10000 100
+Advection of a 10000x10000 global field on 12 threads for 100 steps.
+Advection time 1.80e+01s, GFLOPs rate=1.11e+01 (per core 9.25e-01)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=24 numactl --cpunodebind=0 --membind=0 ./testAdvect 10000 10000 100
+Advection of a 10000x10000 global field on 24 threads for 100 steps.
+Advection time 1.93e+01s, GFLOPs rate=1.04e+01 (per core 4.32e-01)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=48 ./testAdvect 10000 10000 100
+Advection of a 10000x10000 global field on 48 threads for 100 steps.
+Advection time 2.50e+01s, GFLOPs rate=8.01e+00 (per core 1.67e-01)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+======================================================================================
+                  Resource Usage on 2024-05-22 00:26:41:
+   Job Id:             116210240.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      4.45
+   NCPUs Requested:    48                     NCPUs Used: 48              
+                                           CPU Time Used: 00:11:46        
+   Memory Requested:   32.0GB                Memory Used: 1.5GB           
+   Walltime requested: 00:04:00            Walltime Used: 00:02:47        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================

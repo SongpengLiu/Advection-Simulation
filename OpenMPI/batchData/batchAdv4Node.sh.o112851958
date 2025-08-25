@@ -1,0 +1,227 @@
+
+
+mpirun -np 48 ./testAdvect 100000 1000 100
+Advection of a 100000x1000 global field over 48x1 processes for 100 steps.
+Advection time 2.15e+00s, GFLOPs rate=9.32e+01 (per core 1.94e+00)
+Avg error of final field:  1.255e-01
+Max error of final field:  3.098e-01
+
+
+mpirun -np 96 ./testAdvect 100000 1000 100
+Advection of a 100000x1000 global field over 96x1 processes for 100 steps.
+Advection time 1.03e+00s, GFLOPs rate=1.94e+02 (per core 2.02e+00)
+Avg error of final field:  1.255e-01
+Max error of final field:  3.098e-01
+
+
+mpirun -np 192 ./testAdvect 100000 1000 100
+Advection of a 100000x1000 global field over 192x1 processes for 100 steps.
+Advection time 4.87e-01s, GFLOPs rate=4.11e+02 (per core 2.14e+00)
+Avg error of final field:  1.255e-01
+Max error of final field:  3.098e-01
+
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0779.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0780.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0781.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+gadi-cpu-clx-0788.gadi.nci.org.au
+
+======================================================================================
+                  Resource Usage on 2024-04-04 19:51:43:
+   Job Id:             112851958.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      2.88
+   NCPUs Requested:    192                    NCPUs Used: 192             
+                                           CPU Time Used: 00:32:40        
+   Memory Requested:   128.0GB               Memory Used: 68.38GB         
+   Walltime requested: 00:01:00            Walltime Used: 00:00:27        
+   JobFS requested:    400.0MB                JobFS used: 0B              
+======================================================================================

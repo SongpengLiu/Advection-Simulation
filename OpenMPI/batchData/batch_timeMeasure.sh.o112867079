@@ -1,0 +1,17 @@
+10000 iteration time for send/receive 1 double: 5.65e-04 s 
+10000 iteration time for send/receive 2 double: 2.55e-02 s 
+gadi-cpu-clx-1518.gadi.nci.org.au
+gadi-cpu-clx-1518.gadi.nci.org.au
+
+======================================================================================
+                  Resource Usage on 2024-04-04 21:34:02:
+   Job Id:             112867079.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      0.00
+   NCPUs Requested:    2                      NCPUs Used: 2               
+                                           CPU Time Used: 00:00:01        
+   Memory Requested:   16.0GB                Memory Used: 896.78MB        
+   Walltime requested: 00:00:10            Walltime Used: 00:00:02        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================

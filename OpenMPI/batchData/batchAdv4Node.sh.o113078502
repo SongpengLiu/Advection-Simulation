@@ -1,0 +1,230 @@
+
+
+mpirun -np 48 ./testAdvect -o 1920 10000 100
+Advection of a 1920x10000 global field over 48x1 processes for 100 steps.
+Using overlap communication/computation
+Advection time 3.51e-01s, GFLOPs rate=1.09e+02 (per core 2.28e+00)
+Avg error of final field:  3.057e-02
+Max error of final field:  6.609e-02
+
+
+mpirun -np 96 ./testAdvect -o 1920 10000 100
+Advection of a 1920x10000 global field over 96x1 processes for 100 steps.
+Using overlap communication/computation
+Advection time 1.36e-01s, GFLOPs rate=2.82e+02 (per core 2.94e+00)
+Avg error of final field:  3.057e-02
+Max error of final field:  6.609e-02
+
+
+mpirun -np 192 ./testAdvect -o 1920 10000 100
+Advection of a 1920x10000 global field over 192x1 processes for 100 steps.
+Using overlap communication/computation
+Advection time 5.17e-02s, GFLOPs rate=7.42e+02 (per core 3.87e+00)
+Avg error of final field:  3.057e-02
+Max error of final field:  6.609e-02
+
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2516.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2517.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2518.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+gadi-cpu-clx-2520.gadi.nci.org.au
+
+======================================================================================
+                  Resource Usage on 2024-04-07 16:50:32:
+   Job Id:             113078502.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      2.99
+   NCPUs Requested:    192                    NCPUs Used: 192             
+                                           CPU Time Used: 00:27:51        
+   Memory Requested:   128.0GB               Memory Used: 66.37GB         
+   Walltime requested: 00:01:00            Walltime Used: 00:00:28        
+   JobFS requested:    400.0MB                JobFS used: 0B              
+======================================================================================

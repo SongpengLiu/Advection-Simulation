@@ -1,0 +1,16 @@
+/local/spool/pbs/mom_priv/jobs/112866479.gadi-pbs.SC: line 7: mpirun: command not found
+gadi-cpu-clx-0293.gadi.nci.org.au
+gadi-cpu-clx-0293.gadi.nci.org.au
+
+======================================================================================
+                  Resource Usage on 2024-04-04 21:28:36:
+   Job Id:             112866479.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      0.00
+   NCPUs Requested:    2                      NCPUs Used: 2               
+                                           CPU Time Used: 00:00:00        
+   Memory Requested:   16.0GB                Memory Used: 8.17MB          
+   Walltime requested: 00:00:10            Walltime Used: 00:00:01        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================

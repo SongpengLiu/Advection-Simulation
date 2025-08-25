@@ -1,0 +1,53 @@
+
+OMP_NUM_THREADS=36 ./testAdvect -P 1 10000 10000 100
+Advection of a 10000x10000 global field on 36 threads for 100 steps.
+	using a 1x36 decomposition
+Advection time 7.36e+00s, GFLOPs rate=2.72e+01 (per core 7.55e-01)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=36 ./testAdvect -P 2 10000 10000 100
+Advection of a 10000x10000 global field on 36 threads for 100 steps.
+	using a 2x18 decomposition
+Advection time 7.02e+00s, GFLOPs rate=2.85e+01 (per core 7.91e-01)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=36 ./testAdvect -P 3 10000 10000 100
+Advection of a 10000x10000 global field on 36 threads for 100 steps.
+	using a 3x12 decomposition
+Advection time 6.38e+00s, GFLOPs rate=3.13e+01 (per core 8.71e-01)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=36 ./testAdvect -P 4 10000 10000 100
+Advection of a 10000x10000 global field on 36 threads for 100 steps.
+	using a 4x9 decomposition
+Advection time 6.22e+00s, GFLOPs rate=3.22e+01 (per core 8.93e-01)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=36 ./testAdvect -P 6 10000 10000 100
+Advection of a 10000x10000 global field on 36 threads for 100 steps.
+	using a 6x6 decomposition
+Advection time 6.41e+00s, GFLOPs rate=3.12e+01 (per core 8.66e-01)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+======================================================================================
+                  Resource Usage on 2024-05-22 21:50:11:
+   Job Id:             116261464.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      1.28
+   NCPUs Requested:    36                     NCPUs Used: 36              
+                                           CPU Time Used: 00:17:45        
+   Memory Requested:   32.0GB                Memory Used: 1.5GB           
+   Walltime requested: 00:04:00            Walltime Used: 00:01:04        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================

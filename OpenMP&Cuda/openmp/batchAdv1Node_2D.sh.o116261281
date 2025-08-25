@@ -1,0 +1,45 @@
+
+OMP_NUM_THREADS=36 ./testAdvect -P 1 10000 10000 100
+Advection of a 10000x10000 global field on 36 threads for 100 steps.
+	using a 1x36 decomposition
+Advection time 8.69e+00s, GFLOPs rate=2.30e+01 (per core 6.40e-01)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=36 ./testAdvect -P 2 10000 10000 100
+Advection of a 10000x10000 global field on 36 threads for 100 steps.
+	using a 2x18 decomposition
+Advection time 6.62e+00s, GFLOPs rate=3.02e+01 (per core 8.39e-01)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=36 ./testAdvect -P 4 10000 10000 100
+Advection of a 10000x10000 global field on 36 threads for 100 steps.
+	using a 4x9 decomposition
+Advection time 5.25e+00s, GFLOPs rate=3.81e+01 (per core 1.06e+00)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+OMP_NUM_THREADS=36 ./testAdvect -P 6 10000 10000 100
+Advection of a 10000x10000 global field on 36 threads for 100 steps.
+	using a 6x6 decomposition
+Advection time 6.24e+00s, GFLOPs rate=3.21e+01 (per core 8.91e-01)
+Avg error of final field:  3.215e-09
+Max error of final field:  7.752e-09
+
+
+======================================================================================
+                  Resource Usage on 2024-05-22 21:40:02:
+   Job Id:             116261281.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      1.39
+   NCPUs Requested:    48                     NCPUs Used: 48              
+                                           CPU Time Used: 00:15:11        
+   Memory Requested:   32.0GB                Memory Used: 1.51GB          
+   Walltime requested: 00:04:00            Walltime Used: 00:00:52        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================

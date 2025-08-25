@@ -1,0 +1,123 @@
+
+mpirun -np 1 ./testAdvect 76800 76800 100
+Advection of a 76800x76800 global field over 1x1 processes for 100 steps.
+[gadi-cpu-clx-0645:4155382:0:4155382] Caught signal 11 (Segmentation fault: invalid permissions for mapped object at address 0x146764021000)
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node gadi-cpu-clx-0645 exited on signal 11 (Segmentation fault).
+--------------------------------------------------------------------------
+
+
+mpirun -np 8 ./testAdvect 76800 76800 100
+Advection of a 76800x76800 global field over 8x1 processes for 100 steps.
+
+------------------------------------------------------------------------
+Job 113229820 has exceeded memory allocation on node gadi-cpu-clx-0645.gadi.nci.org.au
+Process "bash", pid 4155291, rss 3403776, vmem 23871488
+Process "113229820.gadi-", pid 4155363, rss 3039232, vmem 10178560
+Process "mpirun", pid 4155399, rss 7647232, vmem 234532864
+Process "testAdvect", pid 4155405, rss 8596611072, vmem 12935696384
+Process "testAdvect", pid 4155406, rss 8543625216, vmem 12922486784
+Process "testAdvect", pid 4155407, rss 8579829760, vmem 12935811072
+Process "testAdvect", pid 4155408, rss 8590032896, vmem 12931067904
+Process "testAdvect", pid 4155409, rss 8563920896, vmem 12961443840
+Process "testAdvect", pid 4155410, rss 8576430080, vmem 12957151232
+Process "testAdvect", pid 4155411, rss 8557150208, vmem 12939792384
+Process "testAdvect", pid 4155412, rss 8561082368, vmem 12931514368
+------------------------------------------------------------------------
+For more information visit https://opus.nci.org.au/x/SwGRAQ
+------------------------------------------------------------------------
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node gadi-cpu-clx-0645 exited on signal 9 (Killed).
+--------------------------------------------------------------------------
+
+
+mpirun -np 24 ./testAdvect 76800 76800 100
+Advection of a 76800x76800 global field over 24x1 processes for 100 steps.
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node gadi-cpu-clx-0645 exited on signal 9 (Killed).
+--------------------------------------------------------------------------
+
+
+mpirun -np 48 ./testAdvect 76800 76800 100
+Advection of a 76800x76800 global field over 48x1 processes for 100 steps.
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 12 with PID 0 on node gadi-cpu-clx-0645 exited on signal 9 (Killed).
+--------------------------------------------------------------------------
+
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+gadi-cpu-clx-0645.gadi.nci.org.au
+
+======================================================================================
+                  Resource Usage on 2024-04-08 23:18:21:
+   Job Id:             113229820.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      1.76
+   NCPUs Requested:    48                     NCPUs Used: 48              
+                                           CPU Time Used: 00:13:25        
+   Memory Requested:   64.0GB                Memory Used: 64.0GB          
+   Walltime requested: 00:02:00            Walltime Used: 00:01:06        
+   JobFS requested:    100.0MB                JobFS used: 8.16MB          
+======================================================================================

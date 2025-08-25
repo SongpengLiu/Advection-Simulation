@@ -1,0 +1,2117 @@
+
+mpirun -np 48 ./testAdvect -P 48 1920 1920 100
+Advection of a 1920x1920 global field over 48x1 processes for 100 steps.
+Advection time 2.25e-02s, GFLOPs rate=3.28e+02 (per core 6.83e+00)
+Avg error of final field:  1.041e-02
+Max error of final field:  9.376e-02
+
+
+mpirun -np 48 ./testAdvect -P 24 1920 1920 100
+Advection of a 1920x1920 global field over 24x2 processes for 100 steps.
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951125] *** Process received signal ***
+[gadi-cpu-clx-2598:1951125] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951125] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951125] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x150a23dbecf0]
+[gadi-cpu-clx-2598:1951125] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x150a23a35acf]
+[gadi-cpu-clx-2598:1951125] [ 2] /lib64/libc.so.6(abort+0x127)[0x150a23a08ea5]
+[gadi-cpu-clx-2598:1951125] [ 3] /lib64/libc.so.6(+0x21d79)[0x150a23a08d79]
+[gadi-cpu-clx-2598:1951125] [ 4] /lib64/libc.so.6(+0x47426)[0x150a23a2e426]
+[gadi-cpu-clx-2598:1951125] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951125] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951125] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x150a23a21d85]
+[gadi-cpu-clx-2598:1951125] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951125] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951234] *** Process received signal ***
+[gadi-cpu-clx-2598:1951234] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951234] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951234] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14fe0879dcf0]
+[gadi-cpu-clx-2598:1951234] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14fe08414acf]
+[gadi-cpu-clx-2598:1951234] [ 2] /lib64/libc.so.6(abort+0x127)[0x14fe083e7ea5]
+[gadi-cpu-clx-2598:1951234] [ 3] /lib64/libc.so.6(+0x21d79)[0x14fe083e7d79]
+[gadi-cpu-clx-2598:1951234] [ 4] /lib64/libc.so.6(+0x47426)[0x14fe0840d426]
+[gadi-cpu-clx-2598:1951234] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951234] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951234] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14fe08400d85]
+[gadi-cpu-clx-2598:1951234] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951234] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951174] *** Process received signal ***
+[gadi-cpu-clx-2598:1951174] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951174] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951174] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14afc8781cf0]
+[gadi-cpu-clx-2598:1951174] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14afc83f8acf]
+[gadi-cpu-clx-2598:1951174] [ 2] /lib64/libc.so.6(abort+0x127)[0x14afc83cbea5]
+[gadi-cpu-clx-2598:1951174] [ 3] /lib64/libc.so.6(+0x21d79)[0x14afc83cbd79]
+[gadi-cpu-clx-2598:1951174] [ 4] /lib64/libc.so.6(+0x47426)[0x14afc83f1426]
+[gadi-cpu-clx-2598:1951174] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951174] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951174] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14afc83e4d85]
+[gadi-cpu-clx-2598:1951174] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951174] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951124] *** Process received signal ***
+[gadi-cpu-clx-2598:1951124] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951124] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951124] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14f26c928cf0]
+[gadi-cpu-clx-2598:1951124] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14f26c59facf]
+[gadi-cpu-clx-2598:1951124] [ 2] /lib64/libc.so.6(abort+0x127)[0x14f26c572ea5]
+[gadi-cpu-clx-2598:1951124] [ 3] /lib64/libc.so.6(+0x21d79)[0x14f26c572d79]
+[gadi-cpu-clx-2598:1951124] [ 4] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951120] *** Process received signal ***
+[gadi-cpu-clx-2598:1951120] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951120] Signal code:  (-6)
+/lib64/libc.so.6(+0x47426)[0x14f26c598426]
+[gadi-cpu-clx-2598:1951124] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951124] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951124] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14f26c58bd85]
+[gadi-cpu-clx-2598:1951124] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951124] *** End of error message ***
+[gadi-cpu-clx-2598:1951120] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14bb254abcf0]
+[gadi-cpu-clx-2598:1951120] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14bb25122acf]
+[gadi-cpu-clx-2598:1951120] [ 2] /lib64/libc.so.6(abort+0x127)[0x14bb250f5ea5]
+[gadi-cpu-clx-2598:1951120] [ 3] /lib64/libc.so.6(+0x21d79)[0x14bb250f5d79]
+[gadi-cpu-clx-2598:1951120] [ 4] /lib64/libc.so.6(+0x47426)[0x14bb2511b426]
+[gadi-cpu-clx-2598:1951120] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951120] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951120] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14bb2510ed85]
+[gadi-cpu-clx-2598:1951120] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951120] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951192] *** Process received signal ***
+[gadi-cpu-clx-2598:1951192] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951192] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951192] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14f154d6dcf0]
+[gadi-cpu-clx-2598:1951192] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14f1549e4acf]
+[gadi-cpu-clx-2598:1951192] [ 2] /lib64/libc.so.6(abort+0x127)[0x14f1549b7ea5]
+[gadi-cpu-clx-2598:1951192] [ 3] /lib64/libc.so.6(+0x21d79)[0x14f1549b7d79]
+[gadi-cpu-clx-2598:1951192] [ 4] /lib64/libc.so.6(+0x47426)[0x14f1549dd426]
+[gadi-cpu-clx-2598:1951192] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951192] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951192] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14f1549d0d85]
+[gadi-cpu-clx-2598:1951192] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951192] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951117] *** Process received signal ***
+[gadi-cpu-clx-2598:1951117] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951117] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951117] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1504b2d1ccf0]
+[gadi-cpu-clx-2598:1951117] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1504b2993acf]
+[gadi-cpu-clx-2598:1951117] [ 2] /lib64/libc.so.6(abort+0x127)[0x1504b2966ea5]
+[gadi-cpu-clx-2598:1951117] [ 3] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951108] *** Process received signal ***
+[gadi-cpu-clx-2598:1951108] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951108] Signal code:  (-6)
+/lib64/libc.so.6(+0x21d79)[0x1504b2966d79]
+[gadi-cpu-clx-2598:1951117] [ 4] /lib64/libc.so.6(+0x47426)[0x1504b298c426]
+[gadi-cpu-clx-2598:1951117] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951117] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951117] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1504b297fd85]
+[gadi-cpu-clx-2598:1951117] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951117] *** End of error message ***
+[gadi-cpu-clx-2598:1951108] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x146ad8a18cf0]
+[gadi-cpu-clx-2598:1951108] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x146ad868facf]
+[gadi-cpu-clx-2598:1951108] [ 2] /lib64/libc.so.6(abort+0x127)[0x146ad8662ea5]
+[gadi-cpu-clx-2598:1951108] [ 3] /lib64/libc.so.6(+0x21d79)[0x146ad8662d79]
+[gadi-cpu-clx-2598:1951108] [ 4] /lib64/libc.so.6(+0x47426)[0x146ad8688426]
+[gadi-cpu-clx-2598:1951108] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951108] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951108] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x146ad867bd85]
+[gadi-cpu-clx-2598:1951108] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951108] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951183] *** Process received signal ***
+[gadi-cpu-clx-2598:1951183] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951183] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951183] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x149f34ba6cf0]
+[gadi-cpu-clx-2598:1951183] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x149f3481dacf]
+[gadi-cpu-clx-2598:1951183] [ 2] /lib64/libc.so.6(abort+0x127)[0x149f347f0ea5]
+[gadi-cpu-clx-2598:1951183] [ 3] /lib64/libc.so.6(+0x21d79)[0x149f347f0d79]
+[gadi-cpu-clx-2598:1951183] [ 4] /lib64/libc.so.6(+0x47426)[0x149f34816426]
+[gadi-cpu-clx-2598:1951183] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951183] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951183] [ 7] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951143] *** Process received signal ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x149f34809d85]
+[gadi-cpu-clx-2598:1951183] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951183] *** End of error message ***
+[gadi-cpu-clx-2598:1951143] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951143] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951143] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x146e9cf64cf0]
+[gadi-cpu-clx-2598:1951143] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x146e9cbdbacf]
+[gadi-cpu-clx-2598:1951143] [ 2] /lib64/libc.so.6(abort+0x127)[0x146e9cbaeea5]
+[gadi-cpu-clx-2598:1951143] [ 3] /lib64/libc.so.6(+0x21d79)[0x146e9cbaed79]
+[gadi-cpu-clx-2598:1951143] [ 4] /lib64/libc.so.6(+0x47426)[0x146e9cbd4426]
+[gadi-cpu-clx-2598:1951143] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951143] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951143] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x146e9cbc7d85]
+[gadi-cpu-clx-2598:1951143] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951143] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951112] *** Process received signal ***
+[gadi-cpu-clx-2598:1951112] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951112] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951112] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14fbf3f91cf0]
+[gadi-cpu-clx-2598:1951112] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14fbf3c08acf]
+[gadi-cpu-clx-2598:1951112] [ 2] /lib64/libc.so.6(abort+0x127)[0x14fbf3bdbea5]
+[gadi-cpu-clx-2598:1951112] [ 3] /lib64/libc.so.6(+0x21d79)[0x14fbf3bdbd79]
+[gadi-cpu-clx-2598:1951112] [ 4] /lib64/libc.so.6(+0x47426)[0x14fbf3c01426]
+[gadi-cpu-clx-2598:1951112] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951112] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951112] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14fbf3bf4d85]
+[gadi-cpu-clx-2598:1951112] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951112] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951127] *** Process received signal ***
+[gadi-cpu-clx-2598:1951127] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951127] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951132] *** Process received signal ***
+[gadi-cpu-clx-2598:1951127] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14da67ed7cf0]
+[gadi-cpu-clx-2598:1951127] [ 1] [gadi-cpu-clx-2598:1951132] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951132] Signal code:  (-6)
+/lib64/libc.so.6(gsignal+0x10f)[0x14da67b4eacf]
+[gadi-cpu-clx-2598:1951127] [ 2] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(abort+0x127)[0x14da67b21ea5]
+[gadi-cpu-clx-2598:1951127] [ 3] /lib64/libc.so.6(+0x21d79)[0x14da67b21d79]
+[gadi-cpu-clx-2598:1951127] [ 4] [gadi-cpu-clx-2598:1951129] *** Process received signal ***
+[gadi-cpu-clx-2598:1951129] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951129] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951132] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x149f28d64cf0]
+[gadi-cpu-clx-2598:1951132] [ 1] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(+0x47426)[0x14da67b47426]
+[gadi-cpu-clx-2598:1951127] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951127] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951127] [ 7] [gadi-cpu-clx-2598:1951217] *** Process received signal ***
+[gadi-cpu-clx-2598:1951217] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951217] Signal code:  (-6)
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x14da67b3ad85]
+[gadi-cpu-clx-2598:1951127] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951127] *** End of error message ***
+/lib64/libc.so.6(gsignal+0x10f)[0x149f289dbacf]
+[gadi-cpu-clx-2598:1951132] [ 2] [gadi-cpu-clx-2598:1951129] [ 0] /lib64/libc.so.6(abort+0x127)[0x149f289aeea5]
+[gadi-cpu-clx-2598:1951132] [ 3] /lib64/libpthread.so.0(+0x12cf0)[0x152165791cf0]
+[gadi-cpu-clx-2598:1951129] [ 1] /lib64/libc.so.6(+0x21d79)[0x149f289aed79]
+[gadi-cpu-clx-2598:1951132] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x152165408acf]
+[gadi-cpu-clx-2598:1951129] [ 2] /lib64/libc.so.6(+0x47426)[0x149f289d4426]
+[gadi-cpu-clx-2598:1951132] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951132] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951132] [ 7] [gadi-cpu-clx-2598:1951217] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1500decfacf0]
+[gadi-cpu-clx-2598:1951217] [ 1] /lib64/libc.so.6(abort+0x127)[0x1521653dbea5]
+[gadi-cpu-clx-2598:1951129] [ 3] /lib64/libc.so.6(__libc_start_main+0xe5)[0x149f289c7d85]
+[gadi-cpu-clx-2598:1951132] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951132] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x1521653dbd79]
+[gadi-cpu-clx-2598:1951129] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x1500de971acf]
+[gadi-cpu-clx-2598:1951217] [ 2] /lib64/libc.so.6(+0x47426)[0x152165401426]
+[gadi-cpu-clx-2598:1951129] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951129] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951129] [ 7] /lib64/libc.so.6(abort+0x127)[0x1500de944ea5]
+[gadi-cpu-clx-2598:1951217] [ 3] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1521653f4d85]
+[gadi-cpu-clx-2598:1951129] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951129] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x1500de944d79]
+[gadi-cpu-clx-2598:1951217] [ 4] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(+0x47426)[0x1500de96a426]
+[gadi-cpu-clx-2598:1951217] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951217] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951217] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1500de95dd85]
+[gadi-cpu-clx-2598:1951217] [ 8] [gadi-cpu-clx-2598:1951178] *** Process received signal ***
+[gadi-cpu-clx-2598:1951178] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951178] Signal code:  (-6)
+./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951217] *** End of error message ***
+[gadi-cpu-clx-2598:1951178] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1510e6637cf0]
+[gadi-cpu-clx-2598:1951178] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1510e62aeacf]
+[gadi-cpu-clx-2598:1951178] [ 2] /lib64/libc.so.6(abort+0x127)[0x1510e6281ea5]
+[gadi-cpu-clx-2598:1951178] [ 3] /lib64/libc.so.6(+0x21d79)[0x1510e6281d79]
+[gadi-cpu-clx-2598:1951178] [ 4] /lib64/libc.so.6(+0x47426)[0x1510e62a7426]
+[gadi-cpu-clx-2598:1951178] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951178] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951178] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1510e629ad85]
+[gadi-cpu-clx-2598:1951178] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951178] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951227] *** Process received signal ***
+[gadi-cpu-clx-2598:1951227] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951227] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951227] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14fca337fcf0]
+[gadi-cpu-clx-2598:1951227] [ 1] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951212] *** Process received signal ***
+/lib64/libc.so.6(gsignal+0x10f)[0x14fca2ff6acf]
+[gadi-cpu-clx-2598:1951227] [ 2] /lib64/libc.so.6(abort+0x127)[0x14fca2fc9ea5]
+[gadi-cpu-clx-2598:1951227] [ 3] [gadi-cpu-clx-2598:1951212] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951212] Signal code:  (-6)
+/lib64/libc.so.6(+0x21d79)[0x14fca2fc9d79]
+[gadi-cpu-clx-2598:1951227] [ 4] /lib64/libc.so.6(+0x47426)[0x14fca2fef426]
+[gadi-cpu-clx-2598:1951227] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951227] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951227] [ 7] [gadi-cpu-clx-2598:1951212] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14924d210cf0]
+[gadi-cpu-clx-2598:1951212] [ 1] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14fca2fe2d85]
+[gadi-cpu-clx-2598:1951227] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951227] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951131] *** Process received signal ***
+[gadi-cpu-clx-2598:1951131] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951131] Signal code:  (-6)
+/lib64/libc.so.6(gsignal+0x10f)[0x14924ce87acf]
+[gadi-cpu-clx-2598:1951212] [ 2] /lib64/libc.so.6(abort+0x127)[0x14924ce5aea5]
+[gadi-cpu-clx-2598:1951212] [ 3] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(+0x21d79)[0x14924ce5ad79]
+[gadi-cpu-clx-2598:1951212] [ 4] [gadi-cpu-clx-2598:1951165] *** Process received signal ***
+/lib64/libc.so.6(+0x47426)[0x14924ce80426]
+[gadi-cpu-clx-2598:1951212] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951212] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951212] [ 7] [gadi-cpu-clx-2598:1951165] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951165] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951131] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14b4063a4cf0]
+[gadi-cpu-clx-2598:1951131] [ 1] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14924ce73d85]
+[gadi-cpu-clx-2598:1951212] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951212] *** End of error message ***
+/lib64/libc.so.6(gsignal+0x10f)[0x14b40601bacf]
+[gadi-cpu-clx-2598:1951131] [ 2] /lib64/libc.so.6(abort+0x127)[0x14b405feeea5]
+[gadi-cpu-clx-2598:1951131] [ 3] /lib64/libc.so.6(+0x21d79)[0x14b405feed79]
+[gadi-cpu-clx-2598:1951131] [ 4] [gadi-cpu-clx-2598:1951165] [ 0] /lib64/libc.so.6(+0x47426)[0x14b406014426]
+[gadi-cpu-clx-2598:1951131] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951131] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951131] [ 7] /lib64/libpthread.so.0(+0x12cf0)[0x146a6a4fccf0]
+[gadi-cpu-clx-2598:1951165] [ 1] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14b406007d85]
+[gadi-cpu-clx-2598:1951131] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951131] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951115] *** Process received signal ***
+[gadi-cpu-clx-2598:1951115] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951115] Signal code:  (-6)
+/lib64/libc.so.6(gsignal+0x10f)[0x146a6a173acf]
+[gadi-cpu-clx-2598:1951165] [ 2] [gadi-cpu-clx-2598:1951115] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x146041dafcf0]
+[gadi-cpu-clx-2598:1951115] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x146041a26acf]
+[gadi-cpu-clx-2598:1951115] [ 2] /lib64/libc.so.6(abort+0x127)[0x1460419f9ea5]
+[gadi-cpu-clx-2598:1951115] [ 3] /lib64/libc.so.6(abort+0x127)[0x146a6a146ea5]
+[gadi-cpu-clx-2598:1951165] [ 3] /lib64/libc.so.6(+0x21d79)[0x146a6a146d79]
+[gadi-cpu-clx-2598:1951165] [ 4] /lib64/libc.so.6(+0x47426)[0x146a6a16c426]
+[gadi-cpu-clx-2598:1951165] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951165] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951165] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x146a6a15fd85]
+[gadi-cpu-clx-2598:1951165] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951165] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x1460419f9d79]
+[gadi-cpu-clx-2598:1951115] [ 4] /lib64/libc.so.6(+0x47426)[0x146041a1f426]
+[gadi-cpu-clx-2598:1951115] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951115] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951115] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x146041a12d85]
+[gadi-cpu-clx-2598:1951115] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951115] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951113] *** Process received signal ***
+[gadi-cpu-clx-2598:1951113] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951113] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951113] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1554bb77dcf0]
+[gadi-cpu-clx-2598:1951113] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1554bb3f4acf]
+[gadi-cpu-clx-2598:1951113] [ 2] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951121] *** Process received signal ***
+[gadi-cpu-clx-2598:1951121] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951121] Signal code:  (-6)
+/lib64/libc.so.6(abort+0x127)[0x1554bb3c7ea5]
+[gadi-cpu-clx-2598:1951113] [ 3] /lib64/libc.so.6(+0x21d79)[0x1554bb3c7d79]
+[gadi-cpu-clx-2598:1951113] [ 4] /lib64/libc.so.6(+0x47426)[0x1554bb3ed426]
+[gadi-cpu-clx-2598:1951113] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951113] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951113] [ 7] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951130] *** Process received signal ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x1554bb3e0d85]
+[gadi-cpu-clx-2598:1951113] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951113] *** End of error message ***
+[gadi-cpu-clx-2598:1951130] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951130] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951121] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14f9dde2dcf0]
+[gadi-cpu-clx-2598:1951121] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14f9ddaa4acf]
+[gadi-cpu-clx-2598:1951121] [ 2] /lib64/libc.so.6(abort+0x127)[0x14f9dda77ea5]
+[gadi-cpu-clx-2598:1951121] [ 3] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951130] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1529e627ecf0]
+[gadi-cpu-clx-2598:1951130] [ 1] /lib64/libc.so.6(+0x21d79)[0x14f9dda77d79]
+[gadi-cpu-clx-2598:1951121] [ 4] [gadi-cpu-clx-2598:1951118] *** Process received signal ***
+[gadi-cpu-clx-2598:1951118] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951118] Signal code:  (-6)
+/lib64/libc.so.6(+0x47426)[0x14f9dda9d426]
+[gadi-cpu-clx-2598:1951121] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951121] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951121] [ 7] /lib64/libc.so.6(gsignal+0x10f)[0x1529e5ef5acf]
+[gadi-cpu-clx-2598:1951130] [ 2] /lib64/libc.so.6(abort+0x127)[0x1529e5ec8ea5]
+[gadi-cpu-clx-2598:1951130] [ 3] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14f9dda90d85]
+[gadi-cpu-clx-2598:1951121] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951121] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x1529e5ec8d79]
+[gadi-cpu-clx-2598:1951130] [ 4] /lib64/libc.so.6(+0x47426)[0x1529e5eee426]
+[gadi-cpu-clx-2598:1951130] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951130] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951130] [ 7] [gadi-cpu-clx-2598:1951118] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x149cd2c8dcf0]
+[gadi-cpu-clx-2598:1951118] [ 1] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1529e5ee1d85]
+[gadi-cpu-clx-2598:1951130] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951130] *** End of error message ***
+/lib64/libc.so.6(gsignal+0x10f)[0x149cd2904acf]
+[gadi-cpu-clx-2598:1951118] [ 2] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(abort+0x127)[0x149cd28d7ea5]
+[gadi-cpu-clx-2598:1951118] [ 3] [gadi-cpu-clx-2598:1951123] *** Process received signal ***
+[gadi-cpu-clx-2598:1951123] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951123] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(+0x21d79)[0x149cd28d7d79]
+[gadi-cpu-clx-2598:1951118] [ 4] [gadi-cpu-clx-2598:1951173] *** Process received signal ***
+[gadi-cpu-clx-2598:1951173] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951173] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951215] *** Process received signal ***
+[gadi-cpu-clx-2598:1951215] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951215] Signal code:  (-6)
+/lib64/libc.so.6(+0x47426)[0x149cd28fd426]
+[gadi-cpu-clx-2598:1951118] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951118] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951118] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x149cd28f0d85]
+[gadi-cpu-clx-2598:1951118] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951118] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951128] *** Process received signal ***
+[gadi-cpu-clx-2598:1951128] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951128] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951193] *** Process received signal ***
+[gadi-cpu-clx-2598:1951193] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951193] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951123] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x149a56875cf0]
+[gadi-cpu-clx-2598:1951173] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x149c43a05cf0]
+[gadi-cpu-clx-2598:1951173] [ 1] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951109] *** Process received signal ***
+[gadi-cpu-clx-2598:1951215] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1477a5d8ecf0]
+[gadi-cpu-clx-2598:1951215] [ 1] [gadi-cpu-clx-2598:1951123] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x149c4367cacf]
+[gadi-cpu-clx-2598:1951173] [ 2] [gadi-cpu-clx-2598:1951109] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951109] Signal code:  (-6)
+/lib64/libc.so.6(gsignal+0x10f)[0x149a564ecacf]
+[gadi-cpu-clx-2598:1951123] [ 2] /lib64/libc.so.6(abort+0x127)[0x149c4364fea5]
+[gadi-cpu-clx-2598:1951173] [ 3] /lib64/libc.so.6(+0x21d79)[0x149c4364fd79]
+[gadi-cpu-clx-2598:1951173] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x1477a5a05acf]
+[gadi-cpu-clx-2598:1951215] [ 2] /lib64/libc.so.6(abort+0x127)[0x1477a59d8ea5]
+[gadi-cpu-clx-2598:1951215] [ 3] [gadi-cpu-clx-2598:1951128] [ 0] /lib64/libc.so.6(abort+0x127)[0x149a564bfea5]
+[gadi-cpu-clx-2598:1951123] [ 3] /lib64/libc.so.6(+0x21d79)[0x149a564bfd79]
+[gadi-cpu-clx-2598:1951123] [ 4] /lib64/libpthread.so.0(+0x12cf0)[0x148518b70cf0]
+[gadi-cpu-clx-2598:1951128] [ 1] [gadi-cpu-clx-2598:1951193] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14f8293d4cf0]
+[gadi-cpu-clx-2598:1951193] [ 1] /lib64/libc.so.6(+0x21d79)[0x1477a59d8d79]
+[gadi-cpu-clx-2598:1951215] [ 4] /lib64/libc.so.6(+0x47426)[0x149a564e5426]
+[gadi-cpu-clx-2598:1951123] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951123] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951123] [ 7] /lib64/libc.so.6(+0x47426)[0x149c43675426]
+[gadi-cpu-clx-2598:1951173] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951173] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951173] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x149c43668d85]
+[gadi-cpu-clx-2598:1951173] /lib64/libc.so.6(+0x47426)[0x1477a59fe426]
+[gadi-cpu-clx-2598:1951215] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951215] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951215] [ 7] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951173] *** End of error message ***
+/lib64/libc.so.6(gsignal+0x10f)[0x1485187e7acf]
+[gadi-cpu-clx-2598:1951128] [ 2] /lib64/libc.so.6(__libc_start_main+0xe5)[0x149a564d8d85]
+[gadi-cpu-clx-2598:1951123] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951123] *** End of error message ***
+/lib64/libc.so.6(gsignal+0x10f)[0x14f82904bacf]
+[gadi-cpu-clx-2598:1951193] [ 2] [gadi-cpu-clx-2598:1951109] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1491c2cfacf0]
+[gadi-cpu-clx-2598:1951109] [ 1] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1477a59f1d85]
+[gadi-cpu-clx-2598:1951215] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951215] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(abort+0x127)[0x1485187baea5]
+[gadi-cpu-clx-2598:1951128] [ 3] /lib64/libc.so.6(+0x21d79)[0x1485187bad79]
+[gadi-cpu-clx-2598:1951128] [ 4] /lib64/libc.so.6(abort+0x127)[0x14f82901eea5]
+[gadi-cpu-clx-2598:1951193] [ 3] /lib64/libc.so.6(+0x21d79)[0x14f82901ed79]
+[gadi-cpu-clx-2598:1951193] [ 4] [gadi-cpu-clx-2598:1951126] *** Process received signal ***
+[gadi-cpu-clx-2598:1951126] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951126] Signal code:  (-6)
+/lib64/libc.so.6(+0x47426)[0x14f829044426]
+[gadi-cpu-clx-2598:1951193] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951193] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951193] [ 7] /lib64/libc.so.6(+0x47426)[0x1485187e0426]
+[gadi-cpu-clx-2598:1951128] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951128] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951128] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1485187d3d85]
+[gadi-cpu-clx-2598:1951128] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951128] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951111] *** Process received signal ***
+[gadi-cpu-clx-2598:1951111] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951111] Signal code:  (-6)
+/lib64/libc.so.6(gsignal+0x10f)[0x1491c2971acf]
+[gadi-cpu-clx-2598:1951109] [ 2] /lib64/libc.so.6(abort+0x127)[0x1491c2944ea5]
+[gadi-cpu-clx-2598:1951109] [ 3] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14f829037d85]
+[gadi-cpu-clx-2598:1951193] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951193] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x1491c2944d79]
+[gadi-cpu-clx-2598:1951109] [ 4] [gadi-cpu-clx-2598:1951126] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1530f3ea8cf0]
+[gadi-cpu-clx-2598:1951126] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1530f3b1facf]
+[gadi-cpu-clx-2598:1951126] [ 2] /lib64/libc.so.6(+0x47426)[0x1491c296a426]
+[gadi-cpu-clx-2598:1951109] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951109] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951109] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1491c295dd85]
+[gadi-cpu-clx-2598:1951109] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951109] *** End of error message ***
+[gadi-cpu-clx-2598:1951111] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x148f65f7bcf0]
+[gadi-cpu-clx-2598:1951111] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x148f65bf2acf]
+[gadi-cpu-clx-2598:1951111] [ 2] /lib64/libc.so.6(abort+0x127)[0x148f65bc5ea5]
+[gadi-cpu-clx-2598:1951111] [ 3] /lib64/libc.so.6(abort+0x127)[0x1530f3af2ea5]
+[gadi-cpu-clx-2598:1951126] [ 3] /lib64/libc.so.6(+0x21d79)[0x1530f3af2d79]
+[gadi-cpu-clx-2598:1951126] [ 4] /lib64/libc.so.6(+0x21d79)[0x148f65bc5d79]
+[gadi-cpu-clx-2598:1951111] [ 4] /lib64/libc.so.6(+0x47426)[0x148f65beb426]
+[gadi-cpu-clx-2598:1951111] [ 5] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951153] *** Process received signal ***
+[gadi-cpu-clx-2598:1951153] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951153] Signal code:  (-6)
+./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951111] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951111] [ 7] /lib64/libc.so.6(+0x47426)[0x1530f3b18426]
+[gadi-cpu-clx-2598:1951126] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951126] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951126] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x148f65bded85]
+[gadi-cpu-clx-2598:1951111] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951111] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x1530f3b0bd85]
+[gadi-cpu-clx-2598:1951126] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951126] *** End of error message ***
+[gadi-cpu-clx-2598:1951153] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1506ed3a0cf0]
+[gadi-cpu-clx-2598:1951153] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1506ed017acf]
+[gadi-cpu-clx-2598:1951153] [ 2] /lib64/libc.so.6(abort+0x127)[0x1506ecfeaea5]
+[gadi-cpu-clx-2598:1951153] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951243] *** Process received signal ***
+[gadi-cpu-clx-2598:1951243] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951243] Signal code:  (-6)
+[ 3] /lib64/libc.so.6(+0x21d79)[0x1506ecfead79]
+[gadi-cpu-clx-2598:1951153] [ 4] /lib64/libc.so.6(+0x47426)[0x1506ed010426]
+[gadi-cpu-clx-2598:1951153] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951153] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951153] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1506ed003d85]
+[gadi-cpu-clx-2598:1951153] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951153] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951243] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x147a153f8cf0]
+[gadi-cpu-clx-2598:1951243] [ 1] [gadi-cpu-clx-2598:1951149] *** Process received signal ***
+[gadi-cpu-clx-2598:1951149] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951149] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(gsignal+0x10f)[0x147a1506facf]
+[gadi-cpu-clx-2598:1951243] [ 2] /lib64/libc.so.6(abort+0x127)[0x147a15042ea5]
+[gadi-cpu-clx-2598:1951243] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951135] *** Process received signal ***
+[gadi-cpu-clx-2598:1951116] *** Process received signal ***
+[gadi-cpu-clx-2598:1951116] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951116] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951135] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951135] Signal code:  (-6)
+[ 3] /lib64/libc.so.6(+0x21d79)[0x147a15042d79]
+[gadi-cpu-clx-2598:1951243] [ 4] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951198] *** Process received signal ***
+[gadi-cpu-clx-2598:1951198] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951198] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951149] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x150cb212acf0]
+[gadi-cpu-clx-2598:1951149] [ 1] /lib64/libc.so.6(+0x47426)[0x147a15068426]
+[gadi-cpu-clx-2598:1951243] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951243] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951243] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x147a1505bd85]
+[gadi-cpu-clx-2598:1951243] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951243] *** End of error message ***
+/lib64/libc.so.6(gsignal+0x10f)[0x150cb1da1acf]
+[gadi-cpu-clx-2598:1951149] [ 2] [gadi-cpu-clx-2598:1951116] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1542a3c12cf0]
+[gadi-cpu-clx-2598:1951116] /lib64/libc.so.6(abort+0x127)[0x150cb1d74ea5]
+[gadi-cpu-clx-2598:1951149] [ 3] [ 1] [gadi-cpu-clx-2598:1951135] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x150e62cd6cf0]
+[gadi-cpu-clx-2598:1951135] [ 1] /lib64/libc.so.6(+0x21d79)[0x150cb1d74d79]
+[gadi-cpu-clx-2598:1951149] [ 4] [gadi-cpu-clx-2598:1951198] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x15173d290cf0]
+/lib64/libc.so.6(+0x47426)[0x150cb1d9a426]
+[gadi-cpu-clx-2598:1951149] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951149] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951149] [ 7] /lib64/libc.so.6(gsignal+0x10f)[0x1542a3889acf]
+[gadi-cpu-clx-2598:1951116] [ 2] /lib64/libc.so.6(abort+0x127)[0x1542a385cea5]
+[gadi-cpu-clx-2598:1951116] [gadi-cpu-clx-2598:1951198] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x150e6294dacf]
+[gadi-cpu-clx-2598:1951135] [ 2] [ 3] /lib64/libc.so.6(__libc_start_main+0xe5)[0x150cb1d8dd85]
+[gadi-cpu-clx-2598:1951149] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951149] *** End of error message ***
+/lib64/libc.so.6(gsignal+0x10f)[0x15173cf07acf]
+[gadi-cpu-clx-2598:1951198] [ 2] /lib64/libc.so.6(abort+0x127)[0x150e62920ea5]
+[gadi-cpu-clx-2598:1951135] [ 3] /lib64/libc.so.6(+0x21d79)[0x1542a385cd79]
+[gadi-cpu-clx-2598:1951116] [ 4] /lib64/libc.so.6(abort+0x127)[0x15173cedaea5]
+[gadi-cpu-clx-2598:1951198] [ 3] /lib64/libc.so.6(+0x47426)[0x1542a3882426]
+[gadi-cpu-clx-2598:1951116] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951116] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951116] [ 7] /lib64/libc.so.6(+0x21d79)[0x15173cedad79]
+[gadi-cpu-clx-2598:1951198] [ 4] /lib64/libc.so.6(+0x21d79)[0x150e62920d79]
+[gadi-cpu-clx-2598:1951135] [ 4] /lib64/libc.so.6(+0x47426)[0x15173cf00426]
+[gadi-cpu-clx-2598:1951198] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951198] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951198] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1542a3875d85]
+[gadi-cpu-clx-2598:1951116] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951116] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x150e62946426]
+[gadi-cpu-clx-2598:1951135] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951135] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951135] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15173cef3d85]
+[gadi-cpu-clx-2598:1951198] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951198] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x150e62939d85]
+[gadi-cpu-clx-2598:1951135] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951135] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951202] *** Process received signal ***
+[gadi-cpu-clx-2598:1951202] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951202] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951161] *** Process received signal ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951122] *** Process received signal ***
+[gadi-cpu-clx-2598:1951161] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951161] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951122] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951122] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951202] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14c8240b2cf0]
+[gadi-cpu-clx-2598:1951202] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14c823d29acf]
+[gadi-cpu-clx-2598:1951202] [ 2] [gadi-cpu-clx-2598:1951161] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x145e1649ccf0]
+[gadi-cpu-clx-2598:1951161] [ 1] /lib64/libc.so.6(abort+0x127)[0x14c823cfcea5]
+[gadi-cpu-clx-2598:1951202] [ 3] [gadi-cpu-clx-2598:1951122] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x147c93695cf0]
+[gadi-cpu-clx-2598:1951122] [ 1] /lib64/libc.so.6(+0x21d79)[0x14c823cfcd79]
+[gadi-cpu-clx-2598:1951202] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x145e16113acf]
+[gadi-cpu-clx-2598:1951161] [ 2] /lib64/libc.so.6(abort+0x127)[0x145e160e6ea5]
+[gadi-cpu-clx-2598:1951161] [ 3] /lib64/libc.so.6(+0x47426)[0x14c823d22426]
+[gadi-cpu-clx-2598:1951202] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951202] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951202] [ 7] /lib64/libc.so.6(gsignal+0x10f)[0x147c9330cacf]
+[gadi-cpu-clx-2598:1951122] [ 2] /lib64/libc.so.6(+0x21d79)[0x145e160e6d79]
+[gadi-cpu-clx-2598:1951161] [ 4] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14c823d15d85]
+[gadi-cpu-clx-2598:1951202] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951202] *** End of error message ***
+/lib64/libc.so.6(abort+0x127)[0x147c932dfea5]
+[gadi-cpu-clx-2598:1951122] [ 3] /lib64/libc.so.6(+0x47426)[0x145e1610c426]
+[gadi-cpu-clx-2598:1951161] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951161] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951161] [ 7] /lib64/libc.so.6(+0x21d79)[0x147c932dfd79]
+[gadi-cpu-clx-2598:1951122] [ 4] /lib64/libc.so.6(__libc_start_main+0xe5)[0x145e160ffd85]
+[gadi-cpu-clx-2598:1951161] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951161] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x147c93305426]
+[gadi-cpu-clx-2598:1951122] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951122] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951122] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x147c932f8d85]
+[gadi-cpu-clx-2598:1951122] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951122] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951107] *** Process received signal ***
+[gadi-cpu-clx-2598:1951107] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951107] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951114] *** Process received signal ***
+[gadi-cpu-clx-2598:1951114] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951114] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951110] *** Process received signal ***
+[gadi-cpu-clx-2598:1951107] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x145d76d40cf0]
+[gadi-cpu-clx-2598:1951107] [ 1] [gadi-cpu-clx-2598:1951110] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951110] Signal code:  (-6)
+/lib64/libc.so.6(gsignal+0x10f)[0x145d769b7acf]
+[gadi-cpu-clx-2598:1951107] [ 2] /lib64/libc.so.6(abort+0x127)[0x145d7698aea5]
+[gadi-cpu-clx-2598:1951107] [ 3] /lib64/libc.so.6(+0x21d79)[0x145d7698ad79]
+[gadi-cpu-clx-2598:1951107] [ 4] [gadi-cpu-clx-2598:1951114] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1533e79e9cf0]
+[gadi-cpu-clx-2598:1951114] [ 1] [gadi-cpu-clx-2598:1951110] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x152ce4898cf0]
+[gadi-cpu-clx-2598:1951110] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x152ce450facf]
+[gadi-cpu-clx-2598:1951110] [ 2] /lib64/libc.so.6(+0x47426)[0x145d769b0426]
+[gadi-cpu-clx-2598:1951107] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951107] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951107] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x145d769a3d85]
+[gadi-cpu-clx-2598:1951107] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951107] *** End of error message ***
+/lib64/libc.so.6(gsignal+0x10f)[0x1533e7660acf]
+[gadi-cpu-clx-2598:1951114] [ 2] /lib64/libc.so.6(abort+0x127)[0x1533e7633ea5]
+[gadi-cpu-clx-2598:1951114] [ 3] /lib64/libc.so.6(abort+0x127)[0x152ce44e2ea5]
+[gadi-cpu-clx-2598:1951110] [ 3] /lib64/libc.so.6(+0x21d79)[0x152ce44e2d79]
+/lib64/libc.so.6(+0x21d79)[0x1533e7633d79]
+[gadi-cpu-clx-2598:1951114] [ 4] [gadi-cpu-clx-2598:1951110] [ 4] /lib64/libc.so.6(+0x47426)[0x1533e7659426]
+[gadi-cpu-clx-2598:1951114] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951114] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951114] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1533e764cd85]
+[gadi-cpu-clx-2598:1951114] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951114] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x152ce4508426]
+[gadi-cpu-clx-2598:1951110] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951110] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951110] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x152ce44fbd85]
+[gadi-cpu-clx-2598:1951110] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951110] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951119] *** Process received signal ***
+[gadi-cpu-clx-2598:1951119] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951119] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951207] *** Process received signal ***
+[gadi-cpu-clx-2598:1951207] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951207] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951119] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1493d5ab4cf0]
+[gadi-cpu-clx-2598:1951119] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1493d572bacf]
+[gadi-cpu-clx-2598:1951119] [ 2] /lib64/libc.so.6(abort+0x127)[0x1493d56feea5]
+[gadi-cpu-clx-2598:1951119] [ 3] [gadi-cpu-clx-2598:1951207] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x147a64aa2cf0]
+[gadi-cpu-clx-2598:1951207] [ 1] /lib64/libc.so.6(+0x21d79)[0x1493d56fed79]
+[gadi-cpu-clx-2598:1951119] [ 4] /lib64/libc.so.6(+0x47426)[0x1493d5724426]
+[gadi-cpu-clx-2598:1951119] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951119] [ 6] ./testAdvect[0x401246]
+/lib64/libc.so.6(gsignal+0x10f)[0x147a64719acf]
+[gadi-cpu-clx-2598:1951207] [ 2] [gadi-cpu-clx-2598:1951119] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1493d5717d85]
+[gadi-cpu-clx-2598:1951119] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951119] *** End of error message ***
+/lib64/libc.so.6(abort+0x127)[0x147a646ecea5]
+[gadi-cpu-clx-2598:1951207] [ 3] /lib64/libc.so.6(+0x21d79)[0x147a646ecd79]
+[gadi-cpu-clx-2598:1951207] [ 4] /lib64/libc.so.6(+0x47426)[0x147a64712426]
+[gadi-cpu-clx-2598:1951207] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951207] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951207] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x147a64705d85]
+[gadi-cpu-clx-2598:1951207] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951207] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951138] *** Process received signal ***
+[gadi-cpu-clx-2598:1951138] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951138] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951138] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x152b728b7cf0]
+[gadi-cpu-clx-2598:1951138] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x152b7252eacf]
+[gadi-cpu-clx-2598:1951138] [ 2] /lib64/libc.so.6(abort+0x127)[0x152b72501ea5]
+[gadi-cpu-clx-2598:1951138] [ 3] /lib64/libc.so.6(+0x21d79)[0x152b72501d79]
+[gadi-cpu-clx-2598:1951138] [ 4] /lib64/libc.so.6(+0x47426)[0x152b72527426]
+[gadi-cpu-clx-2598:1951138] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951138] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951138] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x152b7251ad85]
+[gadi-cpu-clx-2598:1951138] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951138] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 33 with PID 0 on node gadi-cpu-clx-2598 exited on signal 6 (Aborted).
+--------------------------------------------------------------------------
+
+
+mpirun -np 48 ./testAdvect -P 12 1920 1920 100
+Advection of a 1920x1920 global field over 12x4 processes for 100 steps.
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951952] *** Process received signal ***
+[gadi-cpu-clx-2598:1951952] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951952] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951952] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14cfc7070cf0]
+[gadi-cpu-clx-2598:1951952] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14cfc6ce7acf]
+[gadi-cpu-clx-2598:1951952] [ 2] /lib64/libc.so.6(abort+0x127)[0x14cfc6cbaea5]
+[gadi-cpu-clx-2598:1951952] [ 3] /lib64/libc.so.6(+0x21d79)[0x14cfc6cbad79]
+[gadi-cpu-clx-2598:1951952] [ 4] /lib64/libc.so.6(+0x47426)[0x14cfc6ce0426]
+[gadi-cpu-clx-2598:1951952] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951952] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951952] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14cfc6cd3d85]
+[gadi-cpu-clx-2598:1951952] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951952] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951973] *** Process received signal ***
+[gadi-cpu-clx-2598:1951973] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951973] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951973] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14af807fbcf0]
+[gadi-cpu-clx-2598:1951973] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14af80472acf]
+[gadi-cpu-clx-2598:1951973] [ 2] /lib64/libc.so.6(abort+0x127)[0x14af80445ea5]
+[gadi-cpu-clx-2598:1951973] [ 3] /lib64/libc.so.6(+0x21d79)[0x14af80445d79]
+[gadi-cpu-clx-2598:1951973] [ 4] /lib64/libc.so.6(+0x47426)[0x14af8046b426]
+[gadi-cpu-clx-2598:1951973] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951973] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951973] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14af8045ed85]
+[gadi-cpu-clx-2598:1951973] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951973] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951934] *** Process received signal ***
+[gadi-cpu-clx-2598:1951934] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951934] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951934] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x151cf7b0dcf0]
+[gadi-cpu-clx-2598:1951934] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x151cf7784acf]
+[gadi-cpu-clx-2598:1951934] [ 2] /lib64/libc.so.6(abort+0x127)[0x151cf7757ea5]
+[gadi-cpu-clx-2598:1951934] [ 3] /lib64/libc.so.6(+0x21d79)[0x151cf7757d79]
+[gadi-cpu-clx-2598:1951934] [ 4] /lib64/libc.so.6(+0x47426)[0x151cf777d426]
+[gadi-cpu-clx-2598:1951934] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951934] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951934] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x151cf7770d85]
+[gadi-cpu-clx-2598:1951934] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951934] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952011] *** Process received signal ***
+[gadi-cpu-clx-2598:1952011] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952011] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952011] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1493dddaecf0]
+[gadi-cpu-clx-2598:1952011] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1493dda25acf]
+[gadi-cpu-clx-2598:1952011] [ 2] /lib64/libc.so.6(abort+0x127)[0x1493dd9f8ea5]
+[gadi-cpu-clx-2598:1952011] [ 3] /lib64/libc.so.6(+0x21d79)[0x1493dd9f8d79]
+[gadi-cpu-clx-2598:1952011] [ 4] /lib64/libc.so.6(+0x47426)[0x1493dda1e426]
+[gadi-cpu-clx-2598:1952011] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952011] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952011] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1493dda11d85]
+[gadi-cpu-clx-2598:1952011] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952011] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952000] *** Process received signal ***
+[gadi-cpu-clx-2598:1952000] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952000] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951924] *** Process received signal ***
+[gadi-cpu-clx-2598:1952000] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1494148e9cf0]
+[gadi-cpu-clx-2598:1952000] [ 1] [gadi-cpu-clx-2598:1951924] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951924] Signal code:  (-6)
+/lib64/libc.so.6(gsignal+0x10f)[0x149414560acf]
+[gadi-cpu-clx-2598:1952000] [ 2] /lib64/libc.so.6(abort+0x127)[0x149414533ea5]
+[gadi-cpu-clx-2598:1952000] [ 3] /lib64/libc.so.6(+0x21d79)[0x149414533d79]
+[gadi-cpu-clx-2598:1952000] [ 4] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951962] *** Process received signal ***
+[gadi-cpu-clx-2598:1951962] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951962] Signal code:  (-6)
+/lib64/libc.so.6(+0x47426)[0x149414559426]
+[gadi-cpu-clx-2598:1952000] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952000] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952000] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14941454cd85]
+[gadi-cpu-clx-2598:1952000] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952000] *** End of error message ***
+[gadi-cpu-clx-2598:1951924] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1497bef0ccf0]
+[gadi-cpu-clx-2598:1951924] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1497beb83acf]
+[gadi-cpu-clx-2598:1951924] [ 2] /lib64/libc.so.6(abort+0x127)[0x1497beb56ea5]
+[gadi-cpu-clx-2598:1951924] [ 3] [gadi-cpu-clx-2598:1951962] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1465cf51dcf0]
+[gadi-cpu-clx-2598:1951962] [ 1] /lib64/libc.so.6(+0x21d79)[0x1497beb56d79]
+[gadi-cpu-clx-2598:1951924] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x1465cf194acf]
+[gadi-cpu-clx-2598:1951962] [ 2] /lib64/libc.so.6(+0x47426)[0x1497beb7c426]
+[gadi-cpu-clx-2598:1951924] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951924] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951924] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1497beb6fd85]
+[gadi-cpu-clx-2598:1951924] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951924] *** End of error message ***
+/lib64/libc.so.6(abort+0x127)[0x1465cf167ea5]
+[gadi-cpu-clx-2598:1951962] [ 3] /lib64/libc.so.6(+0x21d79)[0x1465cf167d79]
+[gadi-cpu-clx-2598:1951962] [ 4] /lib64/libc.so.6(+0x47426)[0x1465cf18d426]
+[gadi-cpu-clx-2598:1951962] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951962] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951962] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1465cf180d85]
+[gadi-cpu-clx-2598:1951962] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951962] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951986] *** Process received signal ***
+[gadi-cpu-clx-2598:1951986] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951986] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951986] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14b4443bccf0]
+[gadi-cpu-clx-2598:1951986] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14b444033acf]
+[gadi-cpu-clx-2598:1951986] [ 2] /lib64/libc.so.6(abort+0x127)[0x14b444006ea5]
+[gadi-cpu-clx-2598:1951986] [ 3] /lib64/libc.so.6(+0x21d79)[0x14b444006d79]
+[gadi-cpu-clx-2598:1951986] [ 4] /lib64/libc.so.6(+0x47426)[0x14b44402c426]
+[gadi-cpu-clx-2598:1951986] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951986] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951986] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14b44401fd85]
+[gadi-cpu-clx-2598:1951986] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951986] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951901] *** Process received signal ***
+[gadi-cpu-clx-2598:1951901] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951901] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951901] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x153f0cecfcf0]
+[gadi-cpu-clx-2598:1951901] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x153f0cb46acf]
+[gadi-cpu-clx-2598:1951901] [ 2] /lib64/libc.so.6(abort+0x127)[0x153f0cb19ea5]
+[gadi-cpu-clx-2598:1951901] [ 3] /lib64/libc.so.6(+0x21d79)[0x153f0cb19d79]
+[gadi-cpu-clx-2598:1951901] [ 4] /lib64/libc.so.6(+0x47426)[0x153f0cb3f426]
+[gadi-cpu-clx-2598:1951901] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951901] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951901] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x153f0cb32d85]
+[gadi-cpu-clx-2598:1951901] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951901] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951904] *** Process received signal ***
+[gadi-cpu-clx-2598:1951904] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951904] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951904] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x145dd7d19cf0]
+[gadi-cpu-clx-2598:1951904] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x145dd7990acf]
+[gadi-cpu-clx-2598:1951904] [ 2] /lib64/libc.so.6(abort+0x127)[0x145dd7963ea5]
+[gadi-cpu-clx-2598:1951904] [ 3] /lib64/libc.so.6(+0x21d79)[0x145dd7963d79]
+[gadi-cpu-clx-2598:1951904] [ 4] /lib64/libc.so.6(+0x47426)[0x145dd7989426]
+[gadi-cpu-clx-2598:1951904] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951904] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951904] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x145dd797cd85]
+[gadi-cpu-clx-2598:1951904] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951904] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951922] *** Process received signal ***
+[gadi-cpu-clx-2598:1951922] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951922] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951922] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14e18b1e4cf0]
+[gadi-cpu-clx-2598:1951922] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14e18ae5bacf]
+[gadi-cpu-clx-2598:1951922] [ 2] /lib64/libc.so.6(abort+0x127)[0x14e18ae2eea5]
+[gadi-cpu-clx-2598:1951922] [ 3] /lib64/libc.so.6(+0x21d79)[0x14e18ae2ed79]
+[gadi-cpu-clx-2598:1951922] [ 4] /lib64/libc.so.6(+0x47426)[0x14e18ae54426]
+[gadi-cpu-clx-2598:1951922] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951922] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951922] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14e18ae47d85]
+[gadi-cpu-clx-2598:1951922] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951922] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951907] *** Process received signal ***
+[gadi-cpu-clx-2598:1951907] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951907] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951907] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1528326ddcf0]
+[gadi-cpu-clx-2598:1951907] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x152832354acf]
+[gadi-cpu-clx-2598:1951907] [ 2] /lib64/libc.so.6(abort+0x127)[0x152832327ea5]
+[gadi-cpu-clx-2598:1951907] [ 3] /lib64/libc.so.6(+0x21d79)[0x152832327d79]
+[gadi-cpu-clx-2598:1951907] [ 4] /lib64/libc.so.6(+0x47426)[0x15283234d426]
+[gadi-cpu-clx-2598:1951907] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951907] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951907] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x152832340d85]
+[gadi-cpu-clx-2598:1951907] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951907] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951908] *** Process received signal ***
+[gadi-cpu-clx-2598:1951908] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951908] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951908] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x153460da5cf0]
+[gadi-cpu-clx-2598:1951908] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x153460a1cacf]
+[gadi-cpu-clx-2598:1951908] [ 2] /lib64/libc.so.6(abort+0x127)[0x1534609efea5]
+[gadi-cpu-clx-2598:1951908] [ 3] /lib64/libc.so.6(+0x21d79)[0x1534609efd79]
+[gadi-cpu-clx-2598:1951908] [ 4] /lib64/libc.so.6(+0x47426)[0x153460a15426]
+[gadi-cpu-clx-2598:1951908] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951908] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951908] [ 7] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951920] *** Process received signal ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x153460a08d85]
+[gadi-cpu-clx-2598:1951908] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951908] *** End of error message ***
+[gadi-cpu-clx-2598:1951920] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951920] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951920] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14722f052cf0]
+[gadi-cpu-clx-2598:1951920] [ 1] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951918] *** Process received signal ***
+/lib64/libc.so.6(gsignal+0x10f)[0x14722ecc9acf]
+[gadi-cpu-clx-2598:1951920] [ 2] [gadi-cpu-clx-2598:1951918] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951918] Signal code:  (-6)
+/lib64/libc.so.6(abort+0x127)[0x14722ec9cea5]
+[gadi-cpu-clx-2598:1951920] [ 3] /lib64/libc.so.6(+0x21d79)[0x14722ec9cd79]
+[gadi-cpu-clx-2598:1951920] [ 4] /lib64/libc.so.6(+0x47426)[0x14722ecc2426]
+[gadi-cpu-clx-2598:1951920] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951920] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951920] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14722ecb5d85]
+[gadi-cpu-clx-2598:1951920] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951920] *** End of error message ***
+[gadi-cpu-clx-2598:1951918] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14d2e8b47cf0]
+[gadi-cpu-clx-2598:1951918] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14d2e87beacf]
+[gadi-cpu-clx-2598:1951918] [ 2] /lib64/libc.so.6(abort+0x127)[0x14d2e8791ea5]
+[gadi-cpu-clx-2598:1951918] [ 3] /lib64/libc.so.6(+0x21d79)[0x14d2e8791d79]
+[gadi-cpu-clx-2598:1951918] [ 4] /lib64/libc.so.6(+0x47426)[0x14d2e87b7426]
+[gadi-cpu-clx-2598:1951918] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951918] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951918] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14d2e87aad85]
+[gadi-cpu-clx-2598:1951918] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951918] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951914] *** Process received signal ***
+[gadi-cpu-clx-2598:1951914] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951914] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951914] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x148590245cf0]
+[gadi-cpu-clx-2598:1951914] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14858febcacf]
+[gadi-cpu-clx-2598:1951914] [ 2] /lib64/libc.so.6(abort+0x127)[0x14858fe8fea5]
+[gadi-cpu-clx-2598:1951914] [ 3] /lib64/libc.so.6(+0x21d79)[0x14858fe8fd79]
+[gadi-cpu-clx-2598:1951914] [ 4] /lib64/libc.so.6(+0x47426)[0x14858feb5426]
+[gadi-cpu-clx-2598:1951914] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951914] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951914] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14858fea8d85]
+[gadi-cpu-clx-2598:1951914] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951914] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951903] *** Process received signal ***
+[gadi-cpu-clx-2598:1951903] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951903] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951919] *** Process received signal ***
+[gadi-cpu-clx-2598:1951919] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951919] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951906] *** Process received signal ***
+[gadi-cpu-clx-2598:1951906] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951906] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951919] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1539233b6cf0]
+[gadi-cpu-clx-2598:1951919] [ 1] [gadi-cpu-clx-2598:1951903] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1545e2f54cf0]
+[gadi-cpu-clx-2598:1951903] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1545e2bcbacf]
+[gadi-cpu-clx-2598:1951903] [ 2] /lib64/libc.so.6(gsignal+0x10f)[0x15392302dacf]
+[gadi-cpu-clx-2598:1951919] [ 2] /lib64/libc.so.6(abort+0x127)[0x153923000ea5]
+[gadi-cpu-clx-2598:1951919] [ 3] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(abort+0x127)[0x1545e2b9eea5]
+[gadi-cpu-clx-2598:1951903] [ 3] [gadi-cpu-clx-2598:1951906] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x152cd8294cf0]
+[gadi-cpu-clx-2598:1951906] [ 1] [gadi-cpu-clx-2598:1951983] *** Process received signal ***
+[gadi-cpu-clx-2598:1951983] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951983] Signal code:  (-6)
+/lib64/libc.so.6(+0x21d79)[0x153923000d79]
+[gadi-cpu-clx-2598:1951919] [ 4] /lib64/libc.so.6(+0x21d79)[0x1545e2b9ed79]
+[gadi-cpu-clx-2598:1951903] [ 4] /lib64/libc.so.6(+0x47426)[0x153923026426]
+[gadi-cpu-clx-2598:1951919] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951919] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951919] [ 7] /lib64/libc.so.6(gsignal+0x10f)[0x152cd7f0bacf]
+[gadi-cpu-clx-2598:1951906] [ 2] /lib64/libc.so.6(+0x47426)[0x1545e2bc4426]
+[gadi-cpu-clx-2598:1951903] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951903] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951903] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x153923019d85]
+[gadi-cpu-clx-2598:1951919] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951919] *** End of error message ***
+/lib64/libc.so.6(abort+0x127)[0x152cd7edeea5]
+[gadi-cpu-clx-2598:1951906] [ 3] /lib64/libc.so.6(+0x21d79)[0x152cd7eded79]
+[gadi-cpu-clx-2598:1951906] [ 4] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1545e2bb7d85]
+[gadi-cpu-clx-2598:1951903] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951903] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x152cd7f04426]
+[gadi-cpu-clx-2598:1951906] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951906] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951906] [ 7] [gadi-cpu-clx-2598:1951983] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14f0b3c80cf0]
+[gadi-cpu-clx-2598:1951983] /lib64/libc.so.6(__libc_start_main+0xe5)[0x152cd7ef7d85]
+[gadi-cpu-clx-2598:1951906] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951906] *** End of error message ***
+[ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14f0b38f7acf]
+[gadi-cpu-clx-2598:1951983] [ 2] /lib64/libc.so.6(abort+0x127)[0x14f0b38caea5]
+[gadi-cpu-clx-2598:1951983] [ 3] /lib64/libc.so.6(+0x21d79)[0x14f0b38cad79]
+[gadi-cpu-clx-2598:1951983] [ 4] /lib64/libc.so.6(+0x47426)[0x14f0b38f0426]
+[gadi-cpu-clx-2598:1951983] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951983] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951983] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14f0b38e3d85]
+[gadi-cpu-clx-2598:1951983] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951983] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951940] *** Process received signal ***
+[gadi-cpu-clx-2598:1951940] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951940] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951940] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x148674db1cf0]
+[gadi-cpu-clx-2598:1951940] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x148674a28acf]
+[gadi-cpu-clx-2598:1951940] [ 2] /lib64/libc.so.6(abort+0x127)[0x1486749fbea5]
+[gadi-cpu-clx-2598:1951940] [ 3] /lib64/libc.so.6(+0x21d79)[0x1486749fbd79]
+[gadi-cpu-clx-2598:1951940] [ 4] /lib64/libc.so.6(+0x47426)[0x148674a21426]
+[gadi-cpu-clx-2598:1951940] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951940] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951940] [ 7] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x148674a14d85]
+[gadi-cpu-clx-2598:1951940] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951940] *** End of error message ***
+[gadi-cpu-clx-2598:1951927] *** Process received signal ***
+[gadi-cpu-clx-2598:1951927] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951927] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951987] *** Process received signal ***
+[gadi-cpu-clx-2598:1951987] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951987] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951927] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14db457adcf0]
+[gadi-cpu-clx-2598:1951927] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14db45424acf]
+[gadi-cpu-clx-2598:1951927] [ 2] /lib64/libc.so.6(abort+0x127)[0x14db453f7ea5]
+[gadi-cpu-clx-2598:1951927] [ 3] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951987] [ 0] /lib64/libc.so.6(+0x21d79)[0x14db453f7d79]
+[gadi-cpu-clx-2598:1951927] [ 4] /lib64/libc.so.6(+0x47426)[0x14db4541d426]
+[gadi-cpu-clx-2598:1951976] *** Process received signal ***
+[gadi-cpu-clx-2598:1951976] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951976] Signal code:  (-6)
+/lib64/libpthread.so.0(+0x12cf0)[0x152fae5a4cf0]
+[gadi-cpu-clx-2598:1951987] [ 1] [gadi-cpu-clx-2598:1951927] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951927] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951927] [ 7] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951912] *** Process received signal ***
+[gadi-cpu-clx-2598:1951912] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951912] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951958] *** Process received signal ***
+/lib64/libc.so.6(gsignal+0x10f)[0x152fae21bacf]
+[gadi-cpu-clx-2598:1951987] [ 2] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14db45410d85]
+[gadi-cpu-clx-2598:1951927] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951927] *** End of error message ***
+[gadi-cpu-clx-2598:1951958] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951958] Signal code:  (-6)
+/lib64/libc.so.6(abort+0x127)[0x152fae1eeea5]
+[gadi-cpu-clx-2598:1951987] [ 3] [gadi-cpu-clx-2598:1951976] [ 0] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952007] *** Process received signal ***
+[gadi-cpu-clx-2598:1952007] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952007] Signal code:  (-6)
+/lib64/libc.so.6(+0x21d79)[0x152fae1eed79]
+[gadi-cpu-clx-2598:1951987] [ 4] /lib64/libpthread.so.0(+0x12cf0)[0x154f1db68cf0]
+[gadi-cpu-clx-2598:1951976] [ 1] /lib64/libc.so.6(+0x47426)[0x152fae214426]
+[gadi-cpu-clx-2598:1951987] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951987] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951987] [ 7] /lib64/libc.so.6(gsignal+0x10f)[0x154f1d7dfacf]
+[gadi-cpu-clx-2598:1951976] [ 2] [gadi-cpu-clx-2598:1951958] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1539adb5bcf0]
+[gadi-cpu-clx-2598:1951958] [ 1] [gadi-cpu-clx-2598:1951912] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x153c0b677cf0]
+[gadi-cpu-clx-2598:1951912] [ 1] /lib64/libc.so.6(abort+0x127)[0x154f1d7b2ea5]
+[gadi-cpu-clx-2598:1951976] [ 3] /lib64/libc.so.6(gsignal+0x10f)[0x153c0b2eeacf]
+[gadi-cpu-clx-2598:1951912] [ 2] [gadi-cpu-clx-2598:1952007] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14dd6bc2dcf0]
+[gadi-cpu-clx-2598:1952007] [ 1] /lib64/libc.so.6(__libc_start_main+0xe5)[0x152fae207d85]
+[gadi-cpu-clx-2598:1951987] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951987] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x154f1d7b2d79]
+[gadi-cpu-clx-2598:1951976] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x1539ad7d2acf]
+[gadi-cpu-clx-2598:1951958] [ 2] /lib64/libc.so.6(abort+0x127)[0x153c0b2c1ea5]
+[gadi-cpu-clx-2598:1951912] [ 3] /lib64/libc.so.6(+0x47426)[0x154f1d7d8426]
+[gadi-cpu-clx-2598:1951976] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951976] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951976] [ 7] /lib64/libc.so.6(+0x21d79)[0x153c0b2c1d79]
+[gadi-cpu-clx-2598:1951912] [ 4] /lib64/libc.so.6(+0x47426)[0x153c0b2e7426]
+[gadi-cpu-clx-2598:1951912] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951912] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951912] [ 7] /lib64/libc.so.6(abort+0x127)[0x1539ad7a5ea5]
+[gadi-cpu-clx-2598:1951958] [ 3] /lib64/libc.so.6(+0x21d79)[0x1539ad7a5d79]
+[gadi-cpu-clx-2598:1951958] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x14dd6b8a4acf]
+[gadi-cpu-clx-2598:1952007] [ 2] /lib64/libc.so.6(abort+0x127)[0x14dd6b877ea5]
+[gadi-cpu-clx-2598:1952007] [ 3] /lib64/libc.so.6(+0x21d79)[0x14dd6b877d79]
+[gadi-cpu-clx-2598:1952007] [ 4] /lib64/libc.so.6(__libc_start_main+0xe5)[0x154f1d7cbd85]
+[gadi-cpu-clx-2598:1951976] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951976] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x1539ad7cb426]
+[gadi-cpu-clx-2598:1951958] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951958] [ 6] /lib64/libc.so.6(+0x47426)[0x14dd6b89d426]
+[gadi-cpu-clx-2598:1952007] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952007] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952007] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14dd6b890d85]
+[gadi-cpu-clx-2598:1952007] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952007] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x153c0b2dad85]
+[gadi-cpu-clx-2598:1951912] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951912] *** End of error message ***
+./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951958] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1539ad7bed85]
+[gadi-cpu-clx-2598:1951958] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951958] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951995] *** Process received signal ***
+[gadi-cpu-clx-2598:1951995] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951995] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951995] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x152c70d4ccf0]
+[gadi-cpu-clx-2598:1951995] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x152c709c3acf]
+[gadi-cpu-clx-2598:1951995] [ 2] /lib64/libc.so.6(abort+0x127)[0x152c70996ea5]
+[gadi-cpu-clx-2598:1951995] [ 3] /lib64/libc.so.6(+0x21d79)[0x152c70996d79]
+[gadi-cpu-clx-2598:1951995] [ 4] /lib64/libc.so.6(+0x47426)[0x152c709bc426]
+[gadi-cpu-clx-2598:1951995] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951995] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951995] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x152c709afd85]
+[gadi-cpu-clx-2598:1951995] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951995] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951911] *** Process received signal ***
+[gadi-cpu-clx-2598:1951911] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951911] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952004] *** Process received signal ***
+[gadi-cpu-clx-2598:1952004] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952004] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951911] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14f4f90f3cf0]
+[gadi-cpu-clx-2598:1951911] [ 1] [gadi-cpu-clx-2598:1951965] *** Process received signal ***
+[gadi-cpu-clx-2598:1951965] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951965] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951917] *** Process received signal ***
+[gadi-cpu-clx-2598:1951917] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951917] Signal code:  (-6)
+/lib64/libc.so.6(gsignal+0x10f)[0x14f4f8d6aacf]
+[gadi-cpu-clx-2598:1951911] [ 2] /lib64/libc.so.6(abort+0x127)[0x14f4f8d3dea5]
+[gadi-cpu-clx-2598:1951911] [ 3] [gadi-cpu-clx-2598:1952004] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14e6631f6cf0]
+[gadi-cpu-clx-2598:1952004] [ 1] /lib64/libc.so.6(+0x21d79)[0x14f4f8d3dd79]
+[gadi-cpu-clx-2598:1951911] [ 4] /lib64/libc.so.6(+0x47426)[0x14f4f8d63426]
+[gadi-cpu-clx-2598:1951911] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951911] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951911] [ 7] /lib64/libc.so.6(gsignal+0x10f)[0x14e662e6dacf]
+[gadi-cpu-clx-2598:1952004] [ 2] /lib64/libc.so.6(abort+0x127)[0x14e662e40ea5]
+[gadi-cpu-clx-2598:1952004] [ 3] [gadi-cpu-clx-2598:1951917] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x147a22b2acf0]
+[gadi-cpu-clx-2598:1951917] [ 1] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14f4f8d56d85]
+[gadi-cpu-clx-2598:1951911] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951911] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x14e662e40d79]
+[gadi-cpu-clx-2598:1952004] [ 4] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(gsignal+0x10f)[0x147a227a1acf]
+[gadi-cpu-clx-2598:1951917] [ 2] /lib64/libc.so.6(+0x47426)[0x14e662e66426]
+[gadi-cpu-clx-2598:1952004] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952004] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952004] [ 7] [gadi-cpu-clx-2598:1951991] *** Process received signal ***
+[gadi-cpu-clx-2598:1951991] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951991] Signal code:  (-6)
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x14e662e59d85]
+[gadi-cpu-clx-2598:1952004] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952004] *** End of error message ***
+[gadi-cpu-clx-2598:1951965] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14e931ab1cf0]
+[gadi-cpu-clx-2598:1951965] [ 1] /lib64/libc.so.6(abort+0x127)[0x147a22774ea5]
+[gadi-cpu-clx-2598:1951917] [ 3] /lib64/libc.so.6(+0x21d79)[0x147a22774d79]
+[gadi-cpu-clx-2598:1951917] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x14e931728acf]
+[gadi-cpu-clx-2598:1951965] [ 2] /lib64/libc.so.6(+0x47426)[0x147a2279a426]
+[gadi-cpu-clx-2598:1951917] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951917] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951917] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x147a2278dd85]
+[gadi-cpu-clx-2598:1951917] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951917] *** End of error message ***
+/lib64/libc.so.6(abort+0x127)[0x14e9316fbea5]
+[gadi-cpu-clx-2598:1951965] [ 3] [gadi-cpu-clx-2598:1951991] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x15466dde0cf0]
+[gadi-cpu-clx-2598:1951991] [ 1] /lib64/libc.so.6(+0x21d79)[0x14e9316fbd79]
+[gadi-cpu-clx-2598:1951965] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x15466da57acf]
+[gadi-cpu-clx-2598:1951991] [ 2] /lib64/libc.so.6(+0x47426)[0x14e931721426]
+[gadi-cpu-clx-2598:1951965] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951965] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951965] [ 7] /lib64/libc.so.6(abort+0x127)[0x15466da2aea5]
+[gadi-cpu-clx-2598:1951991] [ 3] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952023] *** Process received signal ***
+[gadi-cpu-clx-2598:1952023] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952023] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951971] *** Process received signal ***
+/lib64/libc.so.6(+0x21d79)[0x15466da2ad79]
+[gadi-cpu-clx-2598:1951991] [ 4] [gadi-cpu-clx-2598:1951971] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951971] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951910] *** Process received signal ***
+[gadi-cpu-clx-2598:1951910] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951910] Signal code:  (-6)
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x14e931714d85]
+[gadi-cpu-clx-2598:1951965] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951965] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x15466da50426]
+[gadi-cpu-clx-2598:1951991] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951991] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951991] [ 7] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951921] *** Process received signal ***
+[gadi-cpu-clx-2598:1951902] *** Process received signal ***
+[gadi-cpu-clx-2598:1951902] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951902] Signal code:  (-6)
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x15466da43d85]
+[gadi-cpu-clx-2598:1951991] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951991] *** End of error message ***
+[gadi-cpu-clx-2598:1951921] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951921] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952023] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x153a6ef08cf0]
+[gadi-cpu-clx-2598:1952023] [ 1] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951909] *** Process received signal ***
+[gadi-cpu-clx-2598:1951971] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1523d3b35cf0]
+[gadi-cpu-clx-2598:1951971] [gadi-cpu-clx-2598:1951909] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951909] Signal code:  (-6)
+[ 1] /lib64/libc.so.6(gsignal+0x10f)[0x153a6eb7facf]
+[gadi-cpu-clx-2598:1952023] [ 2] [gadi-cpu-clx-2598:1951910] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14ec887bdcf0]
+[gadi-cpu-clx-2598:1951910] [ 1] [gadi-cpu-clx-2598:1951921] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14d7a2250cf0]
+[gadi-cpu-clx-2598:1951921] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1523d37acacf]
+[gadi-cpu-clx-2598:1951971] [ 2] /lib64/libc.so.6(abort+0x127)[0x1523d377fea5]
+[gadi-cpu-clx-2598:1951971] [ 3] [gadi-cpu-clx-2598:1951902] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x15545f4a2cf0]
+[gadi-cpu-clx-2598:1951902] [ 1] /lib64/libc.so.6(abort+0x127)[0x153a6eb52ea5]
+[gadi-cpu-clx-2598:1952023] [ 3] /lib64/libc.so.6(+0x21d79)[0x153a6eb52d79]
+[gadi-cpu-clx-2598:1952023] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x14ec88434acf]
+[gadi-cpu-clx-2598:1951910] [ 2] /lib64/libc.so.6(abort+0x127)[0x14ec88407ea5]
+[gadi-cpu-clx-2598:1951910] [ 3] /lib64/libc.so.6(+0x47426)[0x153a6eb78426]
+[gadi-cpu-clx-2598:1952023] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952023] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952023] [ 7] /lib64/libc.so.6(gsignal+0x10f)[0x14d7a1ec7acf]
+[gadi-cpu-clx-2598:1951921] [ 2] /lib64/libc.so.6(+0x21d79)[0x1523d377fd79]
+[gadi-cpu-clx-2598:1951971] [ 4] /lib64/libc.so.6(+0x47426)[0x1523d37a5426]
+[gadi-cpu-clx-2598:1951971] [ 5] /lib64/libc.so.6(gsignal+0x10f)[0x15545f119acf]
+[gadi-cpu-clx-2598:1951902] [ 2] /lib64/libc.so.6(abort+0x127)[0x15545f0ecea5]
+[gadi-cpu-clx-2598:1951902] [ 3] /lib64/libc.so.6(+0x21d79)[0x14ec88407d79]
+[gadi-cpu-clx-2598:1951910] [ 4] [gadi-cpu-clx-2598:1951909] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x149ff11d4cf0]
+[gadi-cpu-clx-2598:1951909] [ 1] /lib64/libc.so.6(abort+0x127)[0x14d7a1e9aea5]
+[gadi-cpu-clx-2598:1951921] [ 3] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951971] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951971] [ 7] /lib64/libc.so.6(+0x47426)[0x14ec8842d426]
+[gadi-cpu-clx-2598:1951910] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951910] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951910] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1523d3798d85]
+[gadi-cpu-clx-2598:1951971] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951971] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x15545f0ecd79]
+[gadi-cpu-clx-2598:1951902] [ 4] /lib64/libc.so.6(+0x47426)[0x15545f112426]
+[gadi-cpu-clx-2598:1951902] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951902] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951902] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x153a6eb6bd85]
+[gadi-cpu-clx-2598:1952023] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952023] *** End of error message ***
+/lib64/libc.so.6(gsignal+0x10f)[0x149ff0e4bacf]
+[gadi-cpu-clx-2598:1951909] [ 2] /lib64/libc.so.6(abort+0x127)[0x149ff0e1eea5]
+[gadi-cpu-clx-2598:1951909] [ 3] /lib64/libc.so.6(+0x21d79)[0x14d7a1e9ad79]
+[gadi-cpu-clx-2598:1951921] [ 4] /lib64/libc.so.6(+0x47426)[0x14d7a1ec0426]
+[gadi-cpu-clx-2598:1951921] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951921] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951921] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14ec88420d85]
+[gadi-cpu-clx-2598:1951910] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951910] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x149ff0e1ed79]
+[gadi-cpu-clx-2598:1951909] [ 4] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14d7a1eb3d85]
+[gadi-cpu-clx-2598:1951921] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951921] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x15545f105d85]
+[gadi-cpu-clx-2598:1951902] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951902] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x149ff0e44426]
+[gadi-cpu-clx-2598:1951909] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951909] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951909] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x149ff0e37d85]
+[gadi-cpu-clx-2598:1951909] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951909] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951979] *** Process received signal ***
+[gadi-cpu-clx-2598:1951979] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951979] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951916] *** Process received signal ***
+[gadi-cpu-clx-2598:1951979] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1544feefacf0]
+[gadi-cpu-clx-2598:1951979] [ 1] [gadi-cpu-clx-2598:1951916] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951916] Signal code:  (-6)
+/lib64/libc.so.6(gsignal+0x10f)[0x1544feb71acf]
+[gadi-cpu-clx-2598:1951979] [ 2] /lib64/libc.so.6(abort+0x127)[0x1544feb44ea5]
+[gadi-cpu-clx-2598:1951979] [ 3] /lib64/libc.so.6(+0x21d79)[0x1544feb44d79]
+[gadi-cpu-clx-2598:1951979] [ 4] /lib64/libc.so.6(+0x47426)[0x1544feb6a426]
+[gadi-cpu-clx-2598:1951979] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951979] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951979] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1544feb5dd85]
+[gadi-cpu-clx-2598:1951979] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951979] *** End of error message ***
+[gadi-cpu-clx-2598:1951916] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14f2b8c85cf0]
+[gadi-cpu-clx-2598:1951916] [ 1] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(gsignal+0x10f)[0x14f2b88fcacf]
+[gadi-cpu-clx-2598:1951916] [ 2] [gadi-cpu-clx-2598:1952017] *** Process received signal ***
+[gadi-cpu-clx-2598:1952017] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952017] Signal code:  (-6)
+/lib64/libc.so.6(abort+0x127)[0x14f2b88cfea5]
+[gadi-cpu-clx-2598:1951916] [ 3] /lib64/libc.so.6(+0x21d79)[0x14f2b88cfd79]
+[gadi-cpu-clx-2598:1951916] [ 4] /lib64/libc.so.6(+0x47426)[0x14f2b88f5426]
+[gadi-cpu-clx-2598:1951916] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951916] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951916] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14f2b88e8d85]
+[gadi-cpu-clx-2598:1951916] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951916] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951905] *** Process received signal ***
+[gadi-cpu-clx-2598:1951905] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951905] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952017] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14a65e72ecf0]
+[gadi-cpu-clx-2598:1952017] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14a65e3a5acf]
+[gadi-cpu-clx-2598:1952017] [ 2] /lib64/libc.so.6(abort+0x127)[0x14a65e378ea5]
+[gadi-cpu-clx-2598:1952017] [ 3] /lib64/libc.so.6(+0x21d79)[0x14a65e378d79]
+[gadi-cpu-clx-2598:1952017] [ 4] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951905] [ 0] /lib64/libc.so.6(+0x47426)[0x14a65e39e426]
+[gadi-cpu-clx-2598:1952017] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952017] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952017] [ 7] /lib64/libpthread.so.0(+0x12cf0)[0x14d1589afcf0]
+[gadi-cpu-clx-2598:1951905] [ 1] [gadi-cpu-clx-2598:1951926] *** Process received signal ***
+[gadi-cpu-clx-2598:1951926] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951926] Signal code:  (-6)
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x14a65e391d85]
+[gadi-cpu-clx-2598:1952017] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952017] *** End of error message ***
+/lib64/libc.so.6(gsignal+0x10f)[0x14d158626acf]
+[gadi-cpu-clx-2598:1951905] [ 2] /lib64/libc.so.6(abort+0x127)[0x14d1585f9ea5]
+[gadi-cpu-clx-2598:1951905] [ 3] /lib64/libc.so.6(+0x21d79)[0x14d1585f9d79]
+[gadi-cpu-clx-2598:1951905] [ 4] [gadi-cpu-clx-2598:1951926] [ 0] /lib64/libc.so.6(+0x47426)[0x14d15861f426]
+[gadi-cpu-clx-2598:1951905] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951905] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951905] [ 7] /lib64/libpthread.so.0(+0x12cf0)[0x1542785d4cf0]
+[gadi-cpu-clx-2598:1951926] [ 1] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14d158612d85]
+[gadi-cpu-clx-2598:1951905] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951905] *** End of error message ***
+/lib64/libc.so.6(gsignal+0x10f)[0x15427824bacf]
+[gadi-cpu-clx-2598:1951926] [ 2] /lib64/libc.so.6(abort+0x127)[0x15427821eea5]
+[gadi-cpu-clx-2598:1951926] [ 3] /lib64/libc.so.6(+0x21d79)[0x15427821ed79]
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951915] *** Process received signal ***
+[gadi-cpu-clx-2598:1951926] [ 4] [gadi-cpu-clx-2598:1951915] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951915] Signal code:  (-6)
+/lib64/libc.so.6(+0x47426)[0x154278244426]
+[gadi-cpu-clx-2598:1951926] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951926] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951926] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x154278237d85]
+[gadi-cpu-clx-2598:1951926] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951926] *** End of error message ***
+[gadi-cpu-clx-2598:1951915] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14ef51bc1cf0]
+[gadi-cpu-clx-2598:1951915] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14ef51838acf]
+[gadi-cpu-clx-2598:1951915] [ 2] /lib64/libc.so.6(abort+0x127)[0x14ef5180bea5]
+[gadi-cpu-clx-2598:1951915] [ 3] /lib64/libc.so.6(+0x21d79)[0x14ef5180bd79]
+[gadi-cpu-clx-2598:1951915] [ 4] /lib64/libc.so.6(+0x47426)[0x14ef51831426]
+[gadi-cpu-clx-2598:1951915] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951915] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951915] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14ef51824d85]
+[gadi-cpu-clx-2598:1951915] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951915] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952005] *** Process received signal ***
+[gadi-cpu-clx-2598:1952005] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952005] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952005] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x145ff3746cf0]
+[gadi-cpu-clx-2598:1952005] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x145ff33bdacf]
+[gadi-cpu-clx-2598:1952005] [ 2] /lib64/libc.so.6(abort+0x127)[0x145ff3390ea5]
+[gadi-cpu-clx-2598:1952005] [ 3] /lib64/libc.so.6(+0x21d79)[0x145ff3390d79]
+[gadi-cpu-clx-2598:1952005] [ 4] /lib64/libc.so.6(+0x47426)[0x145ff33b6426]
+[gadi-cpu-clx-2598:1952005] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952005] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952005] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x145ff33a9d85]
+[gadi-cpu-clx-2598:1952005] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952005] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951913] *** Process received signal ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1951948] *** Process received signal ***
+[gadi-cpu-clx-2598:1951913] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951913] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951948] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1951948] Signal code:  (-6)
+[gadi-cpu-clx-2598:1951913] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x153d50cc5cf0]
+[gadi-cpu-clx-2598:1951913] [ 1] [gadi-cpu-clx-2598:1951948] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x153345d2fcf0]
+[gadi-cpu-clx-2598:1951948] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x153d5093cacf]
+[gadi-cpu-clx-2598:1951913] [ 2] /lib64/libc.so.6(gsignal+0x10f)[0x1533459a6acf]
+[gadi-cpu-clx-2598:1951948] [ 2] /lib64/libc.so.6(abort+0x127)[0x153d5090fea5]
+[gadi-cpu-clx-2598:1951913] [ 3] /lib64/libc.so.6(abort+0x127)[0x153345979ea5]
+[gadi-cpu-clx-2598:1951948] [ 3] /lib64/libc.so.6(+0x21d79)[0x153d5090fd79]
+[gadi-cpu-clx-2598:1951913] [ 4] /lib64/libc.so.6(+0x21d79)[0x153345979d79]
+[gadi-cpu-clx-2598:1951948] [ 4] /lib64/libc.so.6(+0x47426)[0x153d50935426]
+[gadi-cpu-clx-2598:1951913] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951913] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951913] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x153d50928d85]
+/lib64/libc.so.6(+0x47426)[0x15334599f426]
+[gadi-cpu-clx-2598:1951948] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1951948] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1951948] [ 7] [gadi-cpu-clx-2598:1951913] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951913] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x153345992d85]
+[gadi-cpu-clx-2598:1951948] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1951948] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 44 with PID 0 on node gadi-cpu-clx-2598 exited on signal 6 (Aborted).
+--------------------------------------------------------------------------
+
+
+mpirun -np 48 ./testAdvect -P 8 1920 1920 100
+Advection of a 1920x1920 global field over 8x6 processes for 100 steps.
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952734] *** Process received signal ***
+[gadi-cpu-clx-2598:1952734] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952734] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952734] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14d21ba2bcf0]
+[gadi-cpu-clx-2598:1952734] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14d21b6a2acf]
+[gadi-cpu-clx-2598:1952734] [ 2] /lib64/libc.so.6(abort+0x127)[0x14d21b675ea5]
+[gadi-cpu-clx-2598:1952734] [ 3] /lib64/libc.so.6(+0x21d79)[0x14d21b675d79]
+[gadi-cpu-clx-2598:1952734] [ 4] /lib64/libc.so.6(+0x47426)[0x14d21b69b426]
+[gadi-cpu-clx-2598:1952734] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952734] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952734] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14d21b68ed85]
+[gadi-cpu-clx-2598:1952734] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952734] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952808] *** Process received signal ***
+[gadi-cpu-clx-2598:1952808] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952808] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952808] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14adaf01ccf0]
+[gadi-cpu-clx-2598:1952808] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14adaec93acf]
+[gadi-cpu-clx-2598:1952808] [ 2] /lib64/libc.so.6(abort+0x127)[0x14adaec66ea5]
+[gadi-cpu-clx-2598:1952808] [ 3] /lib64/libc.so.6(+0x21d79)[0x14adaec66d79]
+[gadi-cpu-clx-2598:1952808] [ 4] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952708] *** Process received signal ***
+/lib64/libc.so.6(+0x47426)[0x14adaec8c426]
+[gadi-cpu-clx-2598:1952808] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952808] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952808] [ 7] [gadi-cpu-clx-2598:1952708] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952708] Signal code:  (-6)
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x14adaec7fd85]
+[gadi-cpu-clx-2598:1952808] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952808] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952715] *** Process received signal ***
+[gadi-cpu-clx-2598:1952715] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952715] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952708] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1533516e5cf0]
+[gadi-cpu-clx-2598:1952708] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x15335135cacf]
+[gadi-cpu-clx-2598:1952708] [ 2] [gadi-cpu-clx-2598:1952715] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x146e7078ccf0]
+[gadi-cpu-clx-2598:1952715] [ 1] /lib64/libc.so.6(abort+0x127)[0x15335132fea5]
+[gadi-cpu-clx-2598:1952708] [ 3] /lib64/libc.so.6(+0x21d79)[0x15335132fd79]
+[gadi-cpu-clx-2598:1952708] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x146e70403acf]
+[gadi-cpu-clx-2598:1952715] [ 2] /lib64/libc.so.6(+0x47426)[0x153351355426]
+[gadi-cpu-clx-2598:1952708] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952708] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952708] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x153351348d85]
+[gadi-cpu-clx-2598:1952708] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952708] *** End of error message ***
+/lib64/libc.so.6(abort+0x127)[0x146e703d6ea5]
+[gadi-cpu-clx-2598:1952715] [ 3] /lib64/libc.so.6(+0x21d79)[0x146e703d6d79]
+[gadi-cpu-clx-2598:1952715] [ 4] /lib64/libc.so.6(+0x47426)[0x146e703fc426]
+[gadi-cpu-clx-2598:1952715] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952715] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952715] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x146e703efd85]
+[gadi-cpu-clx-2598:1952715] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952715] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952776] *** Process received signal ***
+[gadi-cpu-clx-2598:1952776] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952776] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952776] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x148ff1166cf0]
+[gadi-cpu-clx-2598:1952776] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x148ff0dddacf]
+[gadi-cpu-clx-2598:1952776] [ 2] /lib64/libc.so.6(abort+0x127)[0x148ff0db0ea5]
+[gadi-cpu-clx-2598:1952776] [ 3] /lib64/libc.so.6(+0x21d79)[0x148ff0db0d79]
+[gadi-cpu-clx-2598:1952776] [ 4] /lib64/libc.so.6(+0x47426)[0x148ff0dd6426]
+[gadi-cpu-clx-2598:1952776] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952776] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952776] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x148ff0dc9d85]
+[gadi-cpu-clx-2598:1952776] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952776] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952700] *** Process received signal ***
+[gadi-cpu-clx-2598:1952700] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952700] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952700] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1465acb15cf0]
+[gadi-cpu-clx-2598:1952700] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1465ac78cacf]
+[gadi-cpu-clx-2598:1952700] [ 2] /lib64/libc.so.6(abort+0x127)[0x1465ac75fea5]
+[gadi-cpu-clx-2598:1952700] [ 3] /lib64/libc.so.6(+0x21d79)[0x1465ac75fd79]
+[gadi-cpu-clx-2598:1952700] [ 4] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952704] *** Process received signal ***
+[gadi-cpu-clx-2598:1952704] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952704] Signal code:  (-6)
+/lib64/libc.so.6(+0x47426)[0x1465ac785426]
+[gadi-cpu-clx-2598:1952700] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952700] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952700] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1465ac778d85]
+[gadi-cpu-clx-2598:1952700] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952700] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952719] *** Process received signal ***
+[gadi-cpu-clx-2598:1952719] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952719] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952704] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x151c5e625cf0]
+[gadi-cpu-clx-2598:1952704] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x151c5e29cacf]
+[gadi-cpu-clx-2598:1952704] [ 2] /lib64/libc.so.6(abort+0x127)[0x151c5e26fea5]
+[gadi-cpu-clx-2598:1952704] [ 3] [gadi-cpu-clx-2598:1952719] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14bf34a79cf0]
+[gadi-cpu-clx-2598:1952719] [ 1] /lib64/libc.so.6(+0x21d79)[0x151c5e26fd79]
+[gadi-cpu-clx-2598:1952704] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x14bf346f0acf]
+[gadi-cpu-clx-2598:1952719] [ 2] /lib64/libc.so.6(+0x47426)[0x151c5e295426]
+[gadi-cpu-clx-2598:1952704] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952704] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952704] [ 7] /lib64/libc.so.6(abort+0x127)[0x14bf346c3ea5]
+[gadi-cpu-clx-2598:1952719] [ 3] /lib64/libc.so.6(__libc_start_main+0xe5)[0x151c5e288d85]
+[gadi-cpu-clx-2598:1952704] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952704] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x14bf346c3d79]
+[gadi-cpu-clx-2598:1952719] [ 4] /lib64/libc.so.6(+0x47426)[0x14bf346e9426]
+[gadi-cpu-clx-2598:1952719] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952719] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952719] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14bf346dcd85]
+[gadi-cpu-clx-2598:1952719] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952719] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952804] *** Process received signal ***
+[gadi-cpu-clx-2598:1952804] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952804] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952804] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14a3a29f1cf0]
+[gadi-cpu-clx-2598:1952804] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14a3a2668acf]
+[gadi-cpu-clx-2598:1952804] [ 2] /lib64/libc.so.6(abort+0x127)[0x14a3a263bea5]
+[gadi-cpu-clx-2598:1952804] [ 3] /lib64/libc.so.6(+0x21d79)[0x14a3a263bd79]
+[gadi-cpu-clx-2598:1952804] [ 4] /lib64/libc.so.6(+0x47426)[0x14a3a2661426]
+[gadi-cpu-clx-2598:1952804] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952804] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952804] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14a3a2654d85]
+[gadi-cpu-clx-2598:1952804] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952804] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952705] *** Process received signal ***
+[gadi-cpu-clx-2598:1952705] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952705] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952722] *** Process received signal ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952797] *** Process received signal ***
+[gadi-cpu-clx-2598:1952797] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952797] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952705] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1482e1eb9cf0]
+[gadi-cpu-clx-2598:1952705] [ 1] [gadi-cpu-clx-2598:1952722] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952722] Signal code:  (-6)
+/lib64/libc.so.6(gsignal+0x10f)[0x1482e1b30acf]
+[gadi-cpu-clx-2598:1952705] [ 2] /lib64/libc.so.6(abort+0x127)[0x1482e1b03ea5]
+[gadi-cpu-clx-2598:1952705] [ 3] /lib64/libc.so.6(+0x21d79)[0x1482e1b03d79]
+[gadi-cpu-clx-2598:1952705] [ 4] /lib64/libc.so.6(+0x47426)[0x1482e1b29426]
+[gadi-cpu-clx-2598:1952705] [ 5] [gadi-cpu-clx-2598:1952797] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x153ebbfa9cf0]
+[gadi-cpu-clx-2598:1952797] [ 1] [gadi-cpu-clx-2598:1952722] [ 0] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952705] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952705] [ 7] /lib64/libpthread.so.0(+0x12cf0)[0x150ed3bc7cf0]
+[gadi-cpu-clx-2598:1952722] [ 1] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1482e1b1cd85]
+[gadi-cpu-clx-2598:1952705] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952705] *** End of error message ***
+/lib64/libc.so.6(gsignal+0x10f)[0x153ebbc20acf]
+[gadi-cpu-clx-2598:1952797] [ 2] /lib64/libc.so.6(gsignal+0x10f)[0x150ed383eacf]
+[gadi-cpu-clx-2598:1952722] [ 2] /lib64/libc.so.6(abort+0x127)[0x150ed3811ea5]
+[gadi-cpu-clx-2598:1952722] [ 3] /lib64/libc.so.6(abort+0x127)[0x153ebbbf3ea5]
+[gadi-cpu-clx-2598:1952797] [ 3] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(+0x21d79)[0x153ebbbf3d79]
+[gadi-cpu-clx-2598:1952797] [ 4] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952711] *** Process received signal ***
+[gadi-cpu-clx-2598:1952711] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952711] Signal code:  (-6)
+/lib64/libc.so.6(+0x21d79)[0x150ed3811d79]
+[gadi-cpu-clx-2598:1952722] [ 4] /lib64/libc.so.6(+0x47426)[0x150ed3837426]
+[gadi-cpu-clx-2598:1952722] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952764] *** Process received signal ***
+[gadi-cpu-clx-2598:1952764] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952764] Signal code:  (-6)
+/lib64/libc.so.6(+0x47426)[0x153ebbc19426]
+[gadi-cpu-clx-2598:1952797] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952797] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952797] [ 7] [gadi-cpu-clx-2598:1952722] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952722] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x153ebbc0cd85]
+[gadi-cpu-clx-2598:1952797] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952797] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x150ed382ad85]
+[gadi-cpu-clx-2598:1952722] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952722] *** End of error message ***
+[gadi-cpu-clx-2598:1952764] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1544ec1d7cf0]
+[gadi-cpu-clx-2598:1952764] [ 1] [gadi-cpu-clx-2598:1952711] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14946f30ccf0]
+/lib64/libc.so.6(gsignal+0x10f)[0x1544ebe4eacf]
+[gadi-cpu-clx-2598:1952764] [ 2] [gadi-cpu-clx-2598:1952711] [ 1] /lib64/libc.so.6(abort+0x127)[0x1544ebe21ea5]
+[gadi-cpu-clx-2598:1952764] [ 3] /lib64/libc.so.6(+0x21d79)[0x1544ebe21d79]
+[gadi-cpu-clx-2598:1952764] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x14946ef83acf]
+[gadi-cpu-clx-2598:1952711] [ 2] /lib64/libc.so.6(abort+0x127)[0x14946ef56ea5]
+[gadi-cpu-clx-2598:1952711] [ 3] /lib64/libc.so.6(+0x47426)[0x1544ebe47426]
+[gadi-cpu-clx-2598:1952764] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952764] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952764] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1544ebe3ad85]
+[gadi-cpu-clx-2598:1952764] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952764] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x14946ef56d79]
+[gadi-cpu-clx-2598:1952711] [ 4] /lib64/libc.so.6(+0x47426)[0x14946ef7c426]
+[gadi-cpu-clx-2598:1952711] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952711] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952711] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14946ef6fd85]
+[gadi-cpu-clx-2598:1952711] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952711] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952792] *** Process received signal ***
+[gadi-cpu-clx-2598:1952792] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952792] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952703] *** Process received signal ***
+[gadi-cpu-clx-2598:1952703] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952703] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952792] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14fd90911cf0]
+[gadi-cpu-clx-2598:1952792] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14fd90588acf]
+[gadi-cpu-clx-2598:1952792] [ 2] /lib64/libc.so.6(abort+0x127)[0x14fd9055bea5]
+[gadi-cpu-clx-2598:1952792] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952695] *** Process received signal ***
+[gadi-cpu-clx-2598:1952695] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952695] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952703] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x147b552fdcf0]
+[gadi-cpu-clx-2598:1952703] [ 1] [ 3] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952732] *** Process received signal ***
+[gadi-cpu-clx-2598:1952732] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952732] Signal code:  (-6)
+/lib64/libc.so.6(+0x21d79)[0x14fd9055bd79]
+[gadi-cpu-clx-2598:1952792] [ 4] /lib64/libc.so.6(+0x47426)[0x14fd90581426]
+[gadi-cpu-clx-2598:1952792] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952792] [ 6] /lib64/libc.so.6(gsignal+0x10f)[0x147b54f74acf]
+[gadi-cpu-clx-2598:1952703] [ 2] /lib64/libc.so.6(abort+0x127)[0x147b54f47ea5]
+[gadi-cpu-clx-2598:1952703] [ 3] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952792] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14fd90574d85]
+[gadi-cpu-clx-2598:1952792] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952792] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x147b54f47d79]
+[gadi-cpu-clx-2598:1952703] [ 4] /lib64/libc.so.6(+0x47426)[0x147b54f6d426]
+[gadi-cpu-clx-2598:1952703] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952703] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952703] [ 7] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952788] *** Process received signal ***
+[gadi-cpu-clx-2598:1952788] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952788] Signal code:  (-6)
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x147b54f60d85]
+[gadi-cpu-clx-2598:1952703] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952703] *** End of error message ***
+[gadi-cpu-clx-2598:1952695] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x153503dd2cf0]
+[gadi-cpu-clx-2598:1952695] [ 1] [gadi-cpu-clx-2598:1952732] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14af5a110cf0]
+[gadi-cpu-clx-2598:1952732] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x153503a49acf]
+[gadi-cpu-clx-2598:1952695] [ 2] /lib64/libc.so.6(gsignal+0x10f)[0x14af59d87acf]
+[gadi-cpu-clx-2598:1952732] [ 2] /lib64/libc.so.6(abort+0x127)[0x153503a1cea5]
+[gadi-cpu-clx-2598:1952695] [ 3] /lib64/libc.so.6(+0x21d79)[0x153503a1cd79]
+[gadi-cpu-clx-2598:1952695] [ 4] /lib64/libc.so.6(abort+0x127)[0x14af59d5aea5]
+[gadi-cpu-clx-2598:1952732] [ 3] [gadi-cpu-clx-2598:1952788] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x152d75cf2cf0]
+[gadi-cpu-clx-2598:1952788] [ 1] /lib64/libc.so.6(+0x47426)[0x153503a42426]
+[gadi-cpu-clx-2598:1952695] [ 5] ./testAdvect[0x402d53]
+/lib64/libc.so.6(gsignal+0x10f)[0x152d75969acf]
+[gadi-cpu-clx-2598:1952788] [ 2] /lib64/libc.so.6(+0x21d79)[0x14af59d5ad79]
+[gadi-cpu-clx-2598:1952732] [ 4] [gadi-cpu-clx-2598:1952695] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952695] [ 7] /lib64/libc.so.6(+0x47426)[0x14af59d80426]
+[gadi-cpu-clx-2598:1952732] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952732] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952732] [ 7] /lib64/libc.so.6(abort+0x127)[0x152d7593cea5]
+[gadi-cpu-clx-2598:1952788] [ 3] /lib64/libc.so.6(__libc_start_main+0xe5)[0x153503a35d85]
+[gadi-cpu-clx-2598:1952695] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952695] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x152d7593cd79]
+[gadi-cpu-clx-2598:1952788] [ 4] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14af59d73d85]
+[gadi-cpu-clx-2598:1952732] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952732] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x152d75962426]
+[gadi-cpu-clx-2598:1952788] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952788] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952788] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x152d75955d85]
+[gadi-cpu-clx-2598:1952788] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952788] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952759] *** Process received signal ***
+[gadi-cpu-clx-2598:1952759] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952759] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952712] *** Process received signal ***
+[gadi-cpu-clx-2598:1952712] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952712] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952759] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14abf260acf0]
+[gadi-cpu-clx-2598:1952759] [ 1] [gadi-cpu-clx-2598:1952712] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14bfbbb61cf0]
+[gadi-cpu-clx-2598:1952712] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14abf2281acf]
+[gadi-cpu-clx-2598:1952759] [ 2] /lib64/libc.so.6(abort+0x127)[0x14abf2254ea5]
+[gadi-cpu-clx-2598:1952759] [ 3] /lib64/libc.so.6(+0x21d79)[0x14abf2254d79]
+[gadi-cpu-clx-2598:1952759] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x14bfbb7d8acf]
+[gadi-cpu-clx-2598:1952712] [ 2] /lib64/libc.so.6(abort+0x127)[0x14bfbb7abea5]
+[gadi-cpu-clx-2598:1952712] [ 3] /lib64/libc.so.6(+0x47426)[0x14abf227a426]
+[gadi-cpu-clx-2598:1952759] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952759] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952759] [ 7] /lib64/libc.so.6(+0x21d79)[0x14bfbb7abd79]
+[gadi-cpu-clx-2598:1952712] [ 4] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14abf226dd85]
+[gadi-cpu-clx-2598:1952759] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952759] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x14bfbb7d1426]
+[gadi-cpu-clx-2598:1952712] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952712] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952712] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14bfbb7c4d85]
+[gadi-cpu-clx-2598:1952712] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952712] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952713] *** Process received signal ***
+[gadi-cpu-clx-2598:1952713] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952713] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952713] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x145a43c4fcf0]
+[gadi-cpu-clx-2598:1952713] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x145a438c6acf]
+[gadi-cpu-clx-2598:1952713] [ 2] /lib64/libc.so.6(abort+0x127)[0x145a43899ea5]
+[gadi-cpu-clx-2598:1952713] [ 3] /lib64/libc.so.6(+0x21d79)[0x145a43899d79]
+[gadi-cpu-clx-2598:1952713] [ 4] /lib64/libc.so.6(+0x47426)[0x145a438bf426]
+[gadi-cpu-clx-2598:1952713] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952713] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952713] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x145a438b2d85]
+[gadi-cpu-clx-2598:1952713] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952713] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952697] *** Process received signal ***
+[gadi-cpu-clx-2598:1952697] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952697] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952697] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x146a2c63ecf0]
+[gadi-cpu-clx-2598:1952697] [ 1] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(gsignal+0x10f)[0x146a2c2b5acf]
+[gadi-cpu-clx-2598:1952697] [ 2] [gadi-cpu-clx-2598:1952701] *** Process received signal ***
+[gadi-cpu-clx-2598:1952701] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952701] Signal code:  (-6)
+/lib64/libc.so.6(abort+0x127)[0x146a2c288ea5]
+[gadi-cpu-clx-2598:1952697] [ 3] /lib64/libc.so.6(+0x21d79)[0x146a2c288d79]
+[gadi-cpu-clx-2598:1952697] [ 4] /lib64/libc.so.6(+0x47426)[0x146a2c2ae426]
+[gadi-cpu-clx-2598:1952697] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952697] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952697] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x146a2c2a1d85]
+[gadi-cpu-clx-2598:1952697] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952697] *** End of error message ***
+[gadi-cpu-clx-2598:1952701] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14753f867cf0]
+[gadi-cpu-clx-2598:1952701] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14753f4deacf]
+[gadi-cpu-clx-2598:1952701] [ 2] /lib64/libc.so.6(abort+0x127)[0x14753f4b1ea5]
+[gadi-cpu-clx-2598:1952701] [ 3] /lib64/libc.so.6(+0x21d79)[0x14753f4b1d79]
+[gadi-cpu-clx-2598:1952701] [ 4] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952771] *** Process received signal ***
+/lib64/libc.so.6(+0x47426)[0x14753f4d7426]
+[gadi-cpu-clx-2598:1952701] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952701] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952701] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14753f4cad85]
+[gadi-cpu-clx-2598:1952701] [gadi-cpu-clx-2598:1952771] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952771] Signal code:  (-6)
+[ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952701] *** End of error message ***
+[gadi-cpu-clx-2598:1952771] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x149e7756dcf0]
+[gadi-cpu-clx-2598:1952771] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x149e771e4acf]
+[gadi-cpu-clx-2598:1952771] [ 2] /lib64/libc.so.6(abort+0x127)[0x149e771b7ea5]
+[gadi-cpu-clx-2598:1952771] [ 3] /lib64/libc.so.6(+0x21d79)[0x149e771b7d79]
+[gadi-cpu-clx-2598:1952771] [ 4] /lib64/libc.so.6(+0x47426)[0x149e771dd426]
+[gadi-cpu-clx-2598:1952771] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952771] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952771] [ 7] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952696] *** Process received signal ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x149e771d0d85]
+[gadi-cpu-clx-2598:1952771] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952771] *** End of error message ***
+[gadi-cpu-clx-2598:1952696] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952696] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952696] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14c8475ddcf0]
+[gadi-cpu-clx-2598:1952696] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14c847254acf]
+[gadi-cpu-clx-2598:1952696] [ 2] /lib64/libc.so.6(abort+0x127)[0x14c847227ea5]
+[gadi-cpu-clx-2598:1952696] [ 3] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952699] *** Process received signal ***
+[gadi-cpu-clx-2598:1952699] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952699] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952716] *** Process received signal ***
+[gadi-cpu-clx-2598:1952716] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952716] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952782] *** Process received signal ***
+/lib64/libc.so.6(+0x21d79)[0x14c847227d79]
+[gadi-cpu-clx-2598:1952696] [ 4] [gadi-cpu-clx-2598:1952782] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952782] Signal code:  (-6)
+/lib64/libc.so.6(+0x47426)[0x14c84724d426]
+[gadi-cpu-clx-2598:1952696] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952696] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952696] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14c847240d85]
+[gadi-cpu-clx-2598:1952696] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952696] *** End of error message ***
+[gadi-cpu-clx-2598:1952699] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1461cd877cf0]
+[gadi-cpu-clx-2598:1952699] [ 1] [gadi-cpu-clx-2598:1952716] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x154b959b1cf0]
+[gadi-cpu-clx-2598:1952716] [ 1] [gadi-cpu-clx-2598:1952782] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x145d8c217cf0]
+[gadi-cpu-clx-2598:1952782] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1461cd4eeacf]
+[gadi-cpu-clx-2598:1952699] [ 2] /lib64/libc.so.6(abort+0x127)[0x1461cd4c1ea5]
+[gadi-cpu-clx-2598:1952699] [ 3] /lib64/libc.so.6(gsignal+0x10f)[0x154b95628acf]
+[gadi-cpu-clx-2598:1952716] [ 2] /lib64/libc.so.6(abort+0x127)[0x154b955fbea5]
+[gadi-cpu-clx-2598:1952716] [ 3] /lib64/libc.so.6(gsignal+0x10f)[0x145d8be8eacf]
+[gadi-cpu-clx-2598:1952782] [ 2] /lib64/libc.so.6(+0x21d79)[0x1461cd4c1d79]
+[gadi-cpu-clx-2598:1952699] [ 4] /lib64/libc.so.6(+0x21d79)[0x154b955fbd79]
+[gadi-cpu-clx-2598:1952716] [ 4] /lib64/libc.so.6(abort+0x127)[0x145d8be61ea5]
+[gadi-cpu-clx-2598:1952782] [ 3] /lib64/libc.so.6(+0x21d79)[0x145d8be61d79]
+[gadi-cpu-clx-2598:1952782] /lib64/libc.so.6(+0x47426)[0x1461cd4e7426]
+[gadi-cpu-clx-2598:1952699] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952699] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952699] [ 7] [ 4] /lib64/libc.so.6(+0x47426)[0x154b95621426]
+[gadi-cpu-clx-2598:1952716] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952716] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952716] [ 7] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952717] *** Process received signal ***
+[gadi-cpu-clx-2598:1952717] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952717] Signal code:  (-6)
+/lib64/libc.so.6(+0x47426)[0x145d8be87426]
+[gadi-cpu-clx-2598:1952782] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952782] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952782] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x154b95614d85]
+[gadi-cpu-clx-2598:1952716] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952716] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x1461cd4dad85]
+[gadi-cpu-clx-2598:1952699] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952699] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x145d8be7ad85]
+[gadi-cpu-clx-2598:1952782] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952782] *** End of error message ***
+[gadi-cpu-clx-2598:1952717] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x145bc1a28cf0]
+[gadi-cpu-clx-2598:1952717] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x145bc169facf]
+[gadi-cpu-clx-2598:1952717] [ 2] /lib64/libc.so.6(abort+0x127)[0x145bc1672ea5]
+[gadi-cpu-clx-2598:1952717] [ 3] /lib64/libc.so.6(+0x21d79)[0x145bc1672d79]
+[gadi-cpu-clx-2598:1952717] [ 4] /lib64/libc.so.6(+0x47426)[0x145bc1698426]
+[gadi-cpu-clx-2598:1952717] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952717] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952717] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x145bc168bd85]
+[gadi-cpu-clx-2598:1952717] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952717] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952727] *** Process received signal ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952801] *** Process received signal ***
+[gadi-cpu-clx-2598:1952727] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952727] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952801] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952801] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952727] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14dc77b17cf0]
+[gadi-cpu-clx-2598:1952727] [ 1] [gadi-cpu-clx-2598:1952801] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14bf02660cf0]
+[gadi-cpu-clx-2598:1952801] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14dc7778eacf]
+[gadi-cpu-clx-2598:1952727] [ 2] /lib64/libc.so.6(abort+0x127)[0x14dc77761ea5]
+/lib64/libc.so.6(gsignal+0x10f)[0x14bf022d7acf]
+[gadi-cpu-clx-2598:1952801] [ 2] /lib64/libc.so.6(abort+0x127)[0x14bf022aaea5]
+[gadi-cpu-clx-2598:1952801] [gadi-cpu-clx-2598:1952727] [ 3] [ 3] /lib64/libc.so.6(+0x21d79)[0x14dc77761d79]
+[gadi-cpu-clx-2598:1952727] [ 4] /lib64/libc.so.6(+0x47426)[0x14dc77787426]
+/lib64/libc.so.6(+0x21d79)[0x14bf022aad79]
+[gadi-cpu-clx-2598:1952801] [ 4] /lib64/libc.so.6(+0x47426)[0x14bf022d0426]
+[gadi-cpu-clx-2598:1952801] [ 5] [gadi-cpu-clx-2598:1952727] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952727] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952727] [ 7] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952801] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952801] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14dc7777ad85]
+[gadi-cpu-clx-2598:1952727] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952727] *** End of error message ***
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x14bf022c3d85]
+[gadi-cpu-clx-2598:1952801] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952801] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952706] *** Process received signal ***
+[gadi-cpu-clx-2598:1952706] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952706] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952706] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1515bba70cf0]
+[gadi-cpu-clx-2598:1952706] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1515bb6e7acf]
+[gadi-cpu-clx-2598:1952706] [ 2] /lib64/libc.so.6(abort+0x127)[0x1515bb6baea5]
+[gadi-cpu-clx-2598:1952706] [ 3] /lib64/libc.so.6(+0x21d79)[0x1515bb6bad79]
+[gadi-cpu-clx-2598:1952706] [ 4] /lib64/libc.so.6(+0x47426)[0x1515bb6e0426]
+[gadi-cpu-clx-2598:1952706] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952706] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952706] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1515bb6d3d85]
+[gadi-cpu-clx-2598:1952706] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952706] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952707] *** Process received signal ***
+[gadi-cpu-clx-2598:1952707] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952707] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952707] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14aee241bcf0]
+[gadi-cpu-clx-2598:1952707] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14aee2092acf]
+[gadi-cpu-clx-2598:1952707] [ 2] /lib64/libc.so.6(abort+0x127)[0x14aee2065ea5]
+[gadi-cpu-clx-2598:1952707] [ 3] /lib64/libc.so.6(+0x21d79)[0x14aee2065d79]
+[gadi-cpu-clx-2598:1952707] [ 4] /lib64/libc.so.6(+0x47426)[0x14aee208b426]
+[gadi-cpu-clx-2598:1952707] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952707] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952707] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14aee207ed85]
+[gadi-cpu-clx-2598:1952707] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952707] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952743] *** Process received signal ***
+[gadi-cpu-clx-2598:1952743] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952743] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952812] *** Process received signal ***
+[gadi-cpu-clx-2598:1952812] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952812] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952743] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x153ae28a9cf0]
+[gadi-cpu-clx-2598:1952743] [ 1] [gadi-cpu-clx-2598:1952812] [ 0] /lib64/libc.so.6(gsignal+0x10f)[0x153ae2520acf]
+[gadi-cpu-clx-2598:1952743] [ 2] /lib64/libpthread.so.0(+0x12cf0)[0x14bf52841cf0]
+[gadi-cpu-clx-2598:1952812] [ 1] /lib64/libc.so.6(abort+0x127)[0x153ae24f3ea5]
+[gadi-cpu-clx-2598:1952743] [ 3] /lib64/libc.so.6(gsignal+0x10f)[0x14bf524b8acf]
+[gadi-cpu-clx-2598:1952812] [ 2] /lib64/libc.so.6(+0x21d79)[0x153ae24f3d79]
+[gadi-cpu-clx-2598:1952743] [ 4] /lib64/libc.so.6(+0x47426)[0x153ae2519426]
+[gadi-cpu-clx-2598:1952743] /lib64/libc.so.6(abort+0x127)[0x14bf5248bea5]
+[gadi-cpu-clx-2598:1952812] [ 3] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952743] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952743] [ 7] /lib64/libc.so.6(+0x21d79)[0x14bf5248bd79]
+[gadi-cpu-clx-2598:1952812] [ 4] /lib64/libc.so.6(__libc_start_main+0xe5)[0x153ae250cd85]
+[gadi-cpu-clx-2598:1952743] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952743] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x14bf524b1426]
+[gadi-cpu-clx-2598:1952812] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952812] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952812] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14bf524a4d85]
+[gadi-cpu-clx-2598:1952812] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952812] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952768] *** Process received signal ***
+[gadi-cpu-clx-2598:1952768] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952768] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952698] *** Process received signal ***
+[gadi-cpu-clx-2598:1952698] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952698] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952768] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14ee583bccf0]
+[gadi-cpu-clx-2598:1952768] [ 1] [gadi-cpu-clx-2598:1952698] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x151313062cf0]
+[gadi-cpu-clx-2598:1952698] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14ee58033acf]
+[gadi-cpu-clx-2598:1952768] [ 2] /lib64/libc.so.6(abort+0x127)[0x14ee58006ea5]
+[gadi-cpu-clx-2598:1952768] [ 3] /lib64/libc.so.6(+0x21d79)[0x14ee58006d79]
+[gadi-cpu-clx-2598:1952768] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x151312cd9acf]
+[gadi-cpu-clx-2598:1952698] [ 2] /lib64/libc.so.6(abort+0x127)[0x151312cacea5]
+[gadi-cpu-clx-2598:1952698] [ 3] /lib64/libc.so.6(+0x21d79)[0x151312cacd79]
+[gadi-cpu-clx-2598:1952698] [ 4] /lib64/libc.so.6(+0x47426)[0x14ee5802c426]
+[gadi-cpu-clx-2598:1952768] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952768] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952768] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14ee5801fd85]
+[gadi-cpu-clx-2598:1952768] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952768] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x151312cd2426]
+[gadi-cpu-clx-2598:1952698] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952698] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952698] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x151312cc5d85]
+[gadi-cpu-clx-2598:1952698] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952698] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952783] *** Process received signal ***
+[gadi-cpu-clx-2598:1952783] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952783] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952702] *** Process received signal ***
+[gadi-cpu-clx-2598:1952702] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952702] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952710] *** Process received signal ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952710] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952710] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952749] *** Process received signal ***
+[gadi-cpu-clx-2598:1952749] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952749] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952783] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14b1405bacf0]
+[gadi-cpu-clx-2598:1952783] [ 1] [gadi-cpu-clx-2598:1952702] [ 0] /lib64/libc.so.6(gsignal+0x10f)[0x14b140231acf]
+[gadi-cpu-clx-2598:1952783] [ 2] [gadi-cpu-clx-2598:1952710] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x15117e580cf0]
+[gadi-cpu-clx-2598:1952710] [ 1] /lib64/libpthread.so.0(+0x12cf0)[0x1501657f6cf0]
+[gadi-cpu-clx-2598:1952702] [ 1] [gadi-cpu-clx-2598:1952749] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x152efa659cf0]
+[gadi-cpu-clx-2598:1952749] [ 1] /lib64/libc.so.6(abort+0x127)[0x14b140204ea5]
+[gadi-cpu-clx-2598:1952783] [ 3] /lib64/libc.so.6(gsignal+0x10f)[0x15016546dacf]
+[gadi-cpu-clx-2598:1952702] [ 2] /lib64/libc.so.6(abort+0x127)[0x150165440ea5]
+[gadi-cpu-clx-2598:1952702] /lib64/libc.so.6(gsignal+0x10f)[0x15117e1f7acf]
+[gadi-cpu-clx-2598:1952710] [ 2] /lib64/libc.so.6(+0x21d79)[0x14b140204d79]
+[gadi-cpu-clx-2598:1952783] [ 4] [ 3] /lib64/libc.so.6(abort+0x127)[0x15117e1caea5]
+[gadi-cpu-clx-2598:1952710] [ 3] /lib64/libc.so.6(+0x21d79)[0x15117e1cad79]
+[gadi-cpu-clx-2598:1952710] [ 4] /lib64/libc.so.6(+0x47426)[0x14b14022a426]
+[gadi-cpu-clx-2598:1952783] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952783] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952783] [ 7] /lib64/libc.so.6(gsignal+0x10f)[0x152efa2d0acf]
+[gadi-cpu-clx-2598:1952749] [ 2] /lib64/libc.so.6(+0x21d79)[0x150165440d79]
+[gadi-cpu-clx-2598:1952702] [ 4] /lib64/libc.so.6(abort+0x127)[0x152efa2a3ea5]
+[gadi-cpu-clx-2598:1952749] [ 3] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14b14021dd85]
+[gadi-cpu-clx-2598:1952783] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952783] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x150165466426]
+[gadi-cpu-clx-2598:1952702] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952702] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952702] [ 7] /lib64/libc.so.6(+0x47426)[0x15117e1f0426]
+[gadi-cpu-clx-2598:1952710] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952710] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952710] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x15117e1e3d85]
+[gadi-cpu-clx-2598:1952710] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952710] *** End of error message ***
+/lib64/libc.so.6(+0x21d79)[0x152efa2a3d79]
+[gadi-cpu-clx-2598:1952749] [ 4] /lib64/libc.so.6(__libc_start_main+0xe5)[0x150165459d85]
+[gadi-cpu-clx-2598:1952702] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952702] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x152efa2c9426]
+[gadi-cpu-clx-2598:1952749] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952749] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952749] [ 7] testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+/lib64/libc.so.6(__libc_start_main+0xe5)[0x152efa2bcd85]
+[gadi-cpu-clx-2598:1952749] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952749] *** End of error message ***
+[gadi-cpu-clx-2598:1952821] *** Process received signal ***
+[gadi-cpu-clx-2598:1952821] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952821] Signal code:  (-6)
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952814] *** Process received signal ***
+[gadi-cpu-clx-2598:1952814] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952814] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952821] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x154942a33cf0]
+[gadi-cpu-clx-2598:1952821] [ 1] [gadi-cpu-clx-2598:1952814] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x147028a88cf0]
+[gadi-cpu-clx-2598:1952814] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1549426aaacf]
+[gadi-cpu-clx-2598:1952821] [ 2] /lib64/libc.so.6(abort+0x127)[0x15494267dea5]
+[gadi-cpu-clx-2598:1952821] [ 3] /lib64/libc.so.6(+0x21d79)[0x15494267dd79]
+[gadi-cpu-clx-2598:1952821] [ 4] /lib64/libc.so.6(gsignal+0x10f)[0x1470286ffacf]
+[gadi-cpu-clx-2598:1952814] [ 2] /lib64/libc.so.6(abort+0x127)[0x1470286d2ea5]
+[gadi-cpu-clx-2598:1952814] [ 3] /lib64/libc.so.6(+0x47426)[0x1549426a3426]
+[gadi-cpu-clx-2598:1952821] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952821] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952821] [ 7] /lib64/libc.so.6(+0x21d79)[0x1470286d2d79]
+[gadi-cpu-clx-2598:1952814] [ 4] /lib64/libc.so.6(__libc_start_main+0xe5)[0x154942696d85]
+[gadi-cpu-clx-2598:1952821] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952821] *** End of error message ***
+/lib64/libc.so.6(+0x47426)[0x1470286f8426]
+[gadi-cpu-clx-2598:1952814] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952814] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952814] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1470286ebd85]
+[gadi-cpu-clx-2598:1952814] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952814] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952718] *** Process received signal ***
+[gadi-cpu-clx-2598:1952718] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952718] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952718] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14ff561e2cf0]
+[gadi-cpu-clx-2598:1952718] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14ff55e59acf]
+[gadi-cpu-clx-2598:1952718] [ 2] /lib64/libc.so.6(abort+0x127)[0x14ff55e2cea5]
+[gadi-cpu-clx-2598:1952718] [ 3] /lib64/libc.so.6(+0x21d79)[0x14ff55e2cd79]
+[gadi-cpu-clx-2598:1952718] [ 4] /lib64/libc.so.6(+0x47426)[0x14ff55e52426]
+[gadi-cpu-clx-2598:1952718] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952718] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952718] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14ff55e45d85]
+[gadi-cpu-clx-2598:1952718] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952718] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952754] *** Process received signal ***
+[gadi-cpu-clx-2598:1952754] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952754] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952754] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x1520c00cdcf0]
+[gadi-cpu-clx-2598:1952754] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x1520bfd44acf]
+[gadi-cpu-clx-2598:1952754] [ 2] /lib64/libc.so.6(abort+0x127)[0x1520bfd17ea5]
+[gadi-cpu-clx-2598:1952754] [ 3] /lib64/libc.so.6(+0x21d79)[0x1520bfd17d79]
+[gadi-cpu-clx-2598:1952754] [ 4] /lib64/libc.so.6(+0x47426)[0x1520bfd3d426]
+[gadi-cpu-clx-2598:1952754] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952754] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952754] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x1520bfd30d85]
+[gadi-cpu-clx-2598:1952754] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952754] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952714] *** Process received signal ***
+[gadi-cpu-clx-2598:1952714] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952714] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952714] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x14bb3b841cf0]
+[gadi-cpu-clx-2598:1952714] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x14bb3b4b8acf]
+[gadi-cpu-clx-2598:1952714] [ 2] /lib64/libc.so.6(abort+0x127)[0x14bb3b48bea5]
+[gadi-cpu-clx-2598:1952714] [ 3] /lib64/libc.so.6(+0x21d79)[0x14bb3b48bd79]
+[gadi-cpu-clx-2598:1952714] [ 4] /lib64/libc.so.6(+0x47426)[0x14bb3b4b1426]
+[gadi-cpu-clx-2598:1952714] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952714] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952714] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x14bb3b4a4d85]
+[gadi-cpu-clx-2598:1952714] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952714] *** End of error message ***
+testAdvect: parAdvect.c:98: update_boundary: Assertion `Q==1' failed.
+[gadi-cpu-clx-2598:1952709] *** Process received signal ***
+[gadi-cpu-clx-2598:1952709] Signal: Aborted (6)
+[gadi-cpu-clx-2598:1952709] Signal code:  (-6)
+[gadi-cpu-clx-2598:1952709] [ 0] /lib64/libpthread.so.0(+0x12cf0)[0x150f9dbe0cf0]
+[gadi-cpu-clx-2598:1952709] [ 1] /lib64/libc.so.6(gsignal+0x10f)[0x150f9d857acf]
+[gadi-cpu-clx-2598:1952709] [ 2] /lib64/libc.so.6(abort+0x127)[0x150f9d82aea5]
+[gadi-cpu-clx-2598:1952709] [ 3] /lib64/libc.so.6(+0x21d79)[0x150f9d82ad79]
+[gadi-cpu-clx-2598:1952709] [ 4] /lib64/libc.so.6(+0x47426)[0x150f9d850426]
+[gadi-cpu-clx-2598:1952709] [ 5] ./testAdvect[0x402d53]
+[gadi-cpu-clx-2598:1952709] [ 6] ./testAdvect[0x401246]
+[gadi-cpu-clx-2598:1952709] [ 7] /lib64/libc.so.6(__libc_start_main+0xe5)[0x150f9d843d85]
+[gadi-cpu-clx-2598:1952709] [ 8] ./testAdvect[0x4012be]
+[gadi-cpu-clx-2598:1952709] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 14 with PID 0 on node gadi-cpu-clx-2598 exited on signal 6 (Aborted).
+--------------------------------------------------------------------------
+
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+gadi-cpu-clx-2598.gadi.nci.org.au
+
+======================================================================================
+                  Resource Usage on 2024-04-05 23:06:07:
+   Job Id:             113012067.gadi-pbs
+   Project:            c07
+   Exit Status:        0
+   Service Units:      0.80
+   NCPUs Requested:    48                     NCPUs Used: 48              
+                                           CPU Time Used: 00:12:58        
+   Memory Requested:   32.0GB                Memory Used: 18.32GB         
+   Walltime requested: 00:02:00            Walltime Used: 00:00:30        
+   JobFS requested:    100.0MB                JobFS used: 0B              
+======================================================================================
